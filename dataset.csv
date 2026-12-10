@@ -1,0 +1,1237 @@
+ID Ensayo,Proyecto,Elemento , Proveedor,f'c diseño,Fecha de Vaciado,Edad (días),Diámetro,Carga (kN),Asentamiento (cm),Temperatura °C,Laboratorista
+CIL-0458,Puente La Iguana,Losa,Concretera Andina,4000 psi,17/04/2026,7,100,214.6,8.4,17.4,L. Zapata
+CIL-1155,Vía Las Palmas,Losa,Mezclas Del Valle,21,2026-11-23,28,150,320.3,14.1,21.6,A. Gomez
+CIL-0712,Colegio Bello Oriente,Columna,Concretera Andina,35,2026-09-21,28,150,"841,1",10.8,20.1,L. Zapata
+CIL-1009,Torre Laureles,Losa,Premezclados Norte,28,03/11/2026,28,150,576.5,12.5,17.6,L. Zapata
+CIL-0383,Puente La Iguana,Muro,Premezclados Norte,21,2026-03-20,28,100,186.2,-,17.4,J. Restrepo
+CIL-0815,Colegio Bello Oriente,Columna,Concretera Andina,28,2026-02-13,7,150,451.8,13.2,25.7,J. Restrepo
+CIL-1139,Torre Laureles,Viga,Concretera Andina,28,28/05/2026,28,150,437.0,9.5,23.1,L. Zapata
+CIL-0667,  Colegio Bello Oriente  ,Zapata,Mezclas Del Valle,21,07/11/2026,28,100,183.2,N/A,21.9,J. Restrepo
+CIL-0859,Vía Las Palmas,Losa,Mezclas Del Valle,21,13/03/2026,280,100,171.9,10.1,20.3,L. Zapata
+CIL-1030,Torre Laureles,Losa,Concretera Andina,28,2026-07-13,28,150,"584,9",7.4,27.4,J. Restrepo
+CIL-0444,Colegio Bello Oriente,Muro,Mezclas Del Valle,4000 psi,2026-03-14,7,100,"185,2",,20.6,M. Cardona
+CIL-0927,COLEGIO BELLO ORIENTE,Columna,Concretera Andina,28,13/08/2026,28,150,"544,6",13.3,24.1,J. Restrepo
+CIL-0070,Vía Las Palmas,Zapata,MEZCLAS DEL VALLE,21,18/07/2026,14,150,314.2,11.2,27.4,M. Cardona
+CIL-0121,Vía Las Palmas,Losa,Mezclas Del Valle,21,2026-03-30,28,150,432.3,10.8,21.2,A. Gomez
+CIL-0721,Puente La Iguana,Columna,Concretera Andina,28,20/06/2026,28,150,"548,2",8.6,22.5,L. Zapata
+CIL-0850,Hospital Itagüí,Zapata,Mezclas Del Valle,21,28/02/2026,28,150,440.4,"10,5",25.4,A. Gomez
+CIL-0373,Hospital Itagüí,Muro,Mezclas Del Valle,28,2026-05-27,28,150,565.9,150.0,20.8,A. Gomez
+CIL-0497,Colegio Bello Oriente,Muro,Concretera Andina,28,20/02/2026,28,100,224.1,13.0,20.4,A. Gomez
+CIL-0730,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,27/07/2026,7,150,"338,2",15.3,28.2,M. Cardona
+CIL-0397,torre laureles ,Losa,Premezclados Norte,21,14/05/2026,28,150,411.0,10.4,21.3,A. Gomez
+CIL-0684,Colegio Bello Oriente,Muro,Concretera Andina,21,2026-02-09,28,100,"153,1",sin dato,22.1,M. Cardona
+CIL-1064,Vía Las Palmas,Losa,Concretera Andina,28 MPa,30/07/2026,7,100,196.5,9.5,21.5,J. Restrepo
+CIL-0720,Vía Las Palmas,Columna,Concretera Andina,28,2026-03-13,28,100,186.3,sin dato,999.0,J. Restrepo
+CIL-0584,Hospital Itagüí,Muro,premezclados norte ,28,2026-03-04,28,15,591.0,10.6,24.0,L. Zapata
+CIL-0523,Torre Laureles,Losa,CONCRETERA ANDINA,3000 psi,2026-11-30,28,100,201.1,10.5,21.0,M. Cardona
+CIL-0909,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,2026-04-28,14,100,268.6,12.5,22.1,L. Zapata
+CIL-1100,Vía Las Palmas,Muro,Concretera Andina,21,13/07/2026,7,15,300.4,8.9,19.8,A. Gomez
+CIL-0232,Puente La Iguana,Viga,Premezclados Norte,28,2026-07-03,28,150,573.3,9.4,24.8,L. Zapata
+CIL-0311,torre laureles ,Losa,concretera andina ,28,27/07/2026,28,100,"279,0",11.3,18.6,A. Gomez
+CIL-0855,Puente La Iguana,  Losa  ,PREMEZCLADOS NORTE,28,2026-05-08,14,100,214.7,8.0,19.6,A. Gomez
+CIL-0008,Torre Laureles,Viga,Premezclados Norte,28,2026-08-15,28,150,558.2,,22.7,J. Restrepo
+CIL-0160,Vía Las Palmas,Zapata,Mezclas Del Valle,21,25/11/2026,28,10,159.2,11.0,20.8,A. Gomez
+CIL-0835,Torre Laureles,Columna,  Premezclados Norte  ,28,2026-09-28,7,10,157.2,14.7,18.7,L. Zapata
+CIL-0130,Hospital Itagüí,Losa, Premezclados Norte,3000 psi,2026-06-18,7,100,122.8,9.0,25.3,A. Gomez
+CIL-0514,Colegio Bello Oriente,Muro,Concretera Andina,21,09/06/2026,28,150,435.1,16.5,27.8,M. Cardona
+CIL-0679,Hospital Itagüí, Columna,Premezclados Norte,28,2026-07-14,28,150,"476,9",10.6,25.1,M. Cardona
+CIL-0253,Torre Laureles,Losa,PREMEZCLADOS NORTE,28 MPa,17/07/2026,28,150,512.5,10.4,18.3,M. Cardona
+CIL-0305,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-10-22,14,150,407.6,15.1,22.9,A. Gomez
+CIL-0845,Vía Las Palmas,Viga,Mezclas Del Valle,28 MPa,2026-09-15,7,150,336.5,10.0,20.6,J. Restrepo
+CIL-0985,Puente La Iguana,Columna,Premezclados Norte,35,2026-02-23,7,100,"207,9",11.4,26.3,J. Restrepo
+CIL-0523,Torre Laureles,Losa,Concretera Andina,3000 psi,2026-11-30,28,100,201.1,10.5,21.0,M. Cardona
+CIL-0415,Colegio Bello Oriente,Zapata,MEZCLAS DEL VALLE ,21,2026-09-17,14,100,114.4,"18,9",25.2,J. Restrepo
+CIL-0542,Vía Las Palmas,ZAPATA,Mezclas Del Valle,21,2026-03-14,28,150,400.4,8.0,27.0,J. Restrepo
+CIL-1002,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-04-11,28,100,"198,3",12.1,19.2,J. Restrepo
+CIL-1088,Vía Las Palmas,Losa,concretera andina ,21,2026-11-05,28,150,396.3,9.8,24.1,J. Restrepo
+CIL-0621,Torre Laureles,Losa,  Concretera Andina  ,28,2026-06-19,7,100,150.1,7.9,21.7,J. Restrepo
+CIL-0250,  Vía Las Palmas  ,Viga,Mezclas Del Valle,28,05/10/2026,28,150,510.7,13.2,23.7,J. Restrepo
+CIL-0418,Vía Las Palmas,Losa,Mezclas Del Valle,28,2026-05-08,7,100,164.4,13.4,23.4,L. Zapata
+CIL-0400,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,18/05/2026,7,100,149.9,14.8,25.6,A. Gomez
+CIL-0575,Torre Laureles,Zapata,Premezclados Norte,21,2026-09-25,14,150,"329,7",10.2,22.4,J. Restrepo
+CIL-0983,Vía Las Palmas,Viga,Mezclas Del Valle,28,10/04/2026,28,150,506.0,8.0,20.4,M. Cardona
+CIL-0779,Hospital Itagüí,Columna,PREMEZCLADOS NORTE,35,2026-10-10,7,150,435.4,13.0,25.7,M. Cardona
+CIL-1161,Torre Laureles,Losa,PREMEZCLADOS NORTE,28,2026-07-23,28,150,"610,7",8.6,21.8,A. Gomez
+CIL-0648,Puente La Iguana,Viga,premezclados norte ,28,2026-05-28,28,100,-,-,21.9,A. Gomez
+CIL-0198,Hospital Itagüí,Zapata,Mezclas Del Valle,21 MPa,28/07/2026,28,150,"380,4",11.0,16.3,J. Restrepo
+CIL-0810,Torre Laureles,Losa,Concretera Andina,28,15/06/2026,7,150,333.7,14.9,31.5,J. Restrepo
+CIL-0663,Torre Laureles,Viga,concretera andina ,28,2026-09-16,28,150,582.6,13.8,26.3,J. Restrepo
+CIL-1073,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-08-17,14,150,342.1,13.3,20.4,L. Zapata
+CIL-0171,Colegio Bello Oriente,Columna,Mezclas Del Valle,28,2026-08-22,28,100,163.2,21.2,17.4,L. Zapata
+CIL-0612,Colegio Bello Oriente,Losa,  Mezclas Del Valle  ,28,2026-06-08,28,100,259.2,"13,2",sin dato,A. Gomez
+CIL-1188,Puente La Iguana,Losa,Concretera Andina,21 MPa,2026-06-22,14,150,308.4,-1.0,24.5,L. Zapata
+CIL-0950, Puente La Iguana,Viga,Premezclados Norte,28,10/09/2026,28,150,"524,5",7.2,22.1,M. Cardona
+CIL-0157,Vía Las Palmas,Losa,Mezclas Del Valle,28,28/08/2026,7,150,305.8,8.0,24.3,J. Restrepo
+CIL-0176,Hospital Itagüí,Zapata,Mezclas Del Valle,21,2026-02-13,28,150,414.3,5.3,26.0,A. Gomez
+CIL-0291,Puente La Iguana,  Zapata  ,Concretera Andina,21,2026-02-20,28,150,464.8,10.1,15.6,J. Restrepo
+CIL-0737,Colegio Bello Oriente,Columna,Mezclas Del Valle,4000 psi,2026-08-31,28,150,460.3,16.7,20.8,A. Gomez
+CIL-0005,Puente La Iguana,Zapata,Premezclados Norte,21,2026-10-13,14,100,167.6,9.7,24.4,A. Gomez
+CIL-0196,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,25/08/2026,28,150,472.0,"18,3",22.8,M. Cardona
+CIL-0321,Colegio Bello Oriente,Muro,Concretera Andina,28,2026-06-01,14,150,410.5,13.1,29.3,A. Gomez
+CIL-1048,Hospital Itagüí,Columna,Mezclas Del Valle,35,2026-04-11,7,150,455.2,12.6,999.0,L. Zapata
+CIL-0904,Vía Las Palmas,Losa,Mezclas Del Valle,28 MPa,03/06/2026,28,150,559.9,10.7,20.7,L. Zapata
+CIL-0799,  Torre Laureles  ,Columna,Premezclados Norte,28,2026-04-16,28,150,565.6,10.3,26.8,A. Gomez
+CIL-0049,Puente La Iguana,Muro,Concretera Andina,4000 psi,07/09/2026,14,150,460.3,13.5,21.6,L. Zapata
+CIL-0018,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-06-29,14,15,509.9,9.9,21.0,L. Zapata
+CIL-0083,Puente La Iguana,Losa,Concretera Andina,28,2026-09-25,7,150,"0,0",13.6,26.2,A. Gomez
+CIL-0120,Vía Las Palmas,Zapata,Mezclas Del Valle,21 MPa,2026-03-31,28,100,185.6,10.4,22.9,L. Zapata
+CIL-0436,Vía Las Palmas,Viga,mezclas del valle ,28,2026-07-01,28,150,512.4,11.8,18.6,L. Zapata
+CIL-0832,Torre Laureles, Columna,premezclados norte ,28,14/04/2026,28,150,543.6,9.5,15.1,L. Zapata
+CIL-0133,Vía Las Palmas,Losa,Concretera Andina,21,2026-02-03,28,100,160.0,9.5,15.6,L. Zapata
+CIL-0991,Vía Las Palmas, Losa,Mezclas Del Valle,21,15/09/2026,28,150,"395,1",12.1,25.9,J. Restrepo
+CIL-0115,  Hospital Itagüí  ,Losa,Premezclados Norte,21,2026-06-26,7,150,295.4,7.6,21.2,A. Gomez
+CIL-0582,Vía Las Palmas,COLUMNA,Concretera Andina,35 MPa,2026-08-07,7,150,,16.2,19.4,L. Zapata
+CIL-0124,Puente La Iguana,VIGA,Concretera Andina,28 MPa,2026-08-28,28,150,702.7,8.2,20.6,L. Zapata
+CIL-0347,Vía Las Palmas,Columna,Mezclas Del Valle,28,2026-10-26,28,150,421.1,10.5,24.1,L. Zapata
+CIL-0168,Puente La Iguana,Zapata,Concretera Andina,21,15/04/2026,7,15,237.2,13.8,27.7,J. Restrepo
+CIL-0255,Puente La Iguana,Viga,Concretera Andina,28,27/03/2026,28,100,216.8,10.6,23.2,M. Cardona
+CIL-0154,Vía Las Palmas,Columna,Mezclas Del Valle,35,2026-10-31,28,150,636.2,11.4,22.2,A. Gomez
+CIL-0734,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-07-15,28,100,106.0,17.8,26.6,J. Restrepo
+CIL-0447,Vía Las Palmas,Muro,Mezclas Del Valle,21,2026-05-19,7,150,269.1,9.0,18.0,M. Cardona
+CIL-0693,Torre Laureles,Zapata,Premezclados Norte,21,09/07/2026,28,100,159.6,12.9,23.3,L. Zapata
+CIL-0934,Puente La Iguana,Muro,Concretera Andina,28 MPa,2026-11-27,28,150,685.1,N/A,25.3,L. Zapata
+CIL-0483,Vía Las Palmas,Losa,Mezclas Del Valle,28,2026-05-29,14,150,535.4,"6,8",23.7,L. Zapata
+CIL-0947,Hospital Itagüí,Muro,Premezclados Norte,28,02/10/2026,7,150,382.2,14.3,19.3,A. Gomez
+CIL-0798,Puente La Iguana,Losa,Concretera Andina,28,25/04/2026,28,150,445.1,13.1,999.0,L. Zapata
+CIL-0111,Hospital Itagüí,Losa,Premezclados Norte,28,2026-05-07,28,150,521.8,13.3,22.4,A. Gomez
+CIL-0740,Puente La Iguana,Losa,Premezclados Norte,28,2026-06-05,7,100,190.7,8.3,22.2,L. Zapata
+CIL-0089,Puente La Iguana,Zapata,Premezclados Norte,21,17/07/2026,28,100,196.6,7.0,21.6,J. Restrepo
+CIL-1120,Torre Laureles,Columna,Premezclados Norte,28,2026-07-09,7,150,344.6,11.8,16.4,M. Cardona
+CIL-0224,Puente La Iguana,Viga,Concretera Andina,4000 psi,05/08/2026,28,100,256.1,11.7,20.3,M. Cardona
+CIL-1099,Torre Laureles,Columna,Premezclados Norte,4000 psi,2026-05-25,28,150,548.2,,20.1,J. Restrepo
+CIL-0201,Puente La Iguana,Losa,Premezclados Norte,21,2026-07-31,28,150,421.5,11.8,22.1,L. Zapata
+CIL-0732,Hospital Itagüí,Zapata,Premezclados Norte,21 MPa,2026-04-09,28,100,"187,5",10.5,19.0,J. Restrepo
+CIL-0757,Vía Las Palmas,Viga,Mezclas Del Valle,4000 psi,2026-04-29,28,150,470.3,"10,2",22.4,M. Cardona
+CIL-0998, Torre Laureles,Muro,Premezclados Norte,3000 psi,2026-06-26,28,150,"444,0",7.7,20.1,A. Gomez
+CIL-0919,Vía Las Palmas,Losa,Concretera Andina,21,13/02/2026,7,150,241.4,"12,2",18.4,A. Gomez
+CIL-0924,Torre Laureles,Zapata,Concretera Andina,21,21/07/2026,28,150,356.3,12.7,20.6,J. Restrepo
+CIL-0399,Torre Laureles,Muro,Premezclados Norte,28,18/04/2026,7,150,"417,7",10.5,20.6,M. Cardona
+CIL-0112,Puente La Iguana,muro ,Concretera Andina,21,2026-05-04,7,150,348.0,13.1,21.7,J. Restrepo
+CIL-0388,Vía Las Palmas,Zapata,Concretera Andina,21,2026-03-06,28,100,"215,3",11.3,15.8,A. Gomez
+CIL-0452,Vía Las Palmas,Columna,  Mezclas Del Valle  ,35 MPa,2026-06-10,28,150,"671,2",8.6,20.4,M. Cardona
+CIL-1163,colegio bello oriente ,Viga,Concretera Andina,28,2026-02-02,7,150,354.1,15.5,22.5,M. Cardona
+CIL-0886,Vía Las Palmas,Columna,MEZCLAS DEL VALLE,35,2026-09-22,28,150,699.0,6.2,22.1,L. Zapata
+CIL-1087,Hospital Itagüí,  Losa  ,Premezclados Norte,21,2026-05-23,28,150,431.2,N/A,22.2,M. Cardona
+CIL-0874,colegio bello oriente ,Zapata,Mezclas Del Valle,21,2026-10-05,14,150,271.5,18.8,26.1,J. Restrepo
+CIL-0423,Hospital Itagüí,Columna,Premezclados Norte,28,2026-08-14,28,150,"610,5",10.3,19.5,J. Restrepo
+CIL-0207,Vía Las Palmas,Losa,concretera andina ,21,2026-06-25,7,150,"224,0",12.9,22.0,J. Restrepo
+CIL-1020,Puente La Iguana,Losa,Premezclados Norte,28,2026-07-01,28,150,"570,2",9.6,25.0,L. Zapata
+CIL-0489,Vía Las Palmas,Zapata,Concretera Andina,21,2026-11-26,14,100,170.0,7.0,16.6,M. Cardona
+CIL-0382,Vía Las Palmas,Viga,Mezclas Del Valle,28,29/09/2026,7,100,159.3,150.0,22.6,L. Zapata
+CIL-0341,Puente La Iguana,Columna,Concretera Andina,28,2026-04-08,28,100,238.4,11.8,23.6,L. Zapata
+CIL-0222,Torre Laureles,Columna,  Concretera Andina  ,35 MPa,31/03/2026,7,150,506.5,12.3,21.8,L. Zapata
+CIL-0844,Torre Laureles,losa , Concretera Andina,21,2026-10-02,7,100,132.7,9.2,18.5,M. Cardona
+CIL-0825,Puente La Iguana, Viga,Premezclados Norte,28,2026-04-03,7,100,158.8,5.1,23.0,M. Cardona
+CIL-0162,Vía Las Palmas,Columna,Concretera Andina,35,2026-10-30,28,150,,7.7,999.0,M. Cardona
+CIL-0580,Vía Las Palmas,Muro, Concretera Andina,28,14/05/2026,28,15,"562,0",8.7,16.6,J. Restrepo
+CIL-1062,Puente La Iguana,Viga,Premezclados Norte,28,2026-05-06,28,150,554.5,15.0,22.3,A. Gomez
+CIL-0454,Hospital Itagüí,Losa,Premezclados Norte,28 MPa,2026-11-04,28,150,575.9,8.4,22.6,J. Restrepo
+CIL-0767,Vía Las Palmas,Columna,Mezclas Del Valle,28,2026-08-18,28,150,"458,7",8.8,22.4,J. Restrepo
+CIL-1048,Hospital Itagüí,Columna,Mezclas Del Valle,35,2026-04-11,7,150,455.2,12.6,999.0,L. Zapata
+CIL-0831,Hospital Itagüí,Columna,mezclas del valle ,28,2026-02-13,28,100,"253,8",10.3,21.5,L. Zapata
+CIL-0960,Torre Laureles,Viga,Premezclados Norte,28,08/08/2026,28,100,259.6,12.5,19.0,M. Cardona
+CIL-0838,Puente La Iguana,Zapata,Premezclados Norte,21,13/08/2026,7,150,289.1,13.7,-,M. Cardona
+CIL-0378,Vía Las Palmas,Viga,Concretera Andina,28,2026-09-07,28,150,528.9,13.7,21.3,A. Gomez
+CIL-1079,Vía Las Palmas,Losa,Concretera Andina,21,24/02/2026,28,150,476.8,14.2,25.5,J. Restrepo
+CIL-0169,Vía Las Palmas,Losa,Concretera Andina,21,27/04/2026,28,100,228.0,10.1,18.9,J. Restrepo
+CIL-0345,Hospital Itagüí,Losa,Premezclados Norte,4000 psi,2026-10-20,28,150,521.9,10.6,20.0,M. Cardona
+CIL-0606,Puente La Iguana,VIGA,Concretera Andina,28,2026-07-04,28,150,553.8,12.3,22.9,M. Cardona
+CIL-0179,Puente La Iguana,Columna,Premezclados Norte,28,28/02/2026,7,100,171.3,9.5,22.7,L. Zapata
+CIL-0687,Vía Las Palmas,Losa,CONCRETERA ANDINA,21,21/02/2026,7,150,199.6,14.8,26.5,J. Restrepo
+CIL-0611,Puente La Iguana,Viga, Premezclados Norte,28,2026-08-07,14,150,480.1,11.1,23.0,J. Restrepo
+CIL-1033,Puente La Iguana,Columna,PREMEZCLADOS NORTE,35,2026-06-08,28,100,287.1,7.1,21.3,L. Zapata
+CIL-0466,Vía Las Palmas,Muro,Mezclas Del Valle,21,2026-11-16,14,150,302.2,8.7,22.8,M. Cardona
+CIL-0827,Torre Laureles,Viga,Premezclados Norte,28,2026-09-02,14,150,-472.8,11.0,14.4,J. Restrepo
+CIL-0959,Puente La Iguana,Losa,Concretera Andina,21,16/02/2026,28,100,261.7,7.2,19.9,J. Restrepo
+CIL-0408,Puente La Iguana,Columna,Concretera Andina,28,2026-03-16,28,100,196.4,11.0,20.1,J. Restrepo
+CIL-0531,colegio bello oriente ,Columna,Mezclas Del Valle,35,30/05/2026,28,150,649.3,12.5,22.1,L. Zapata
+CIL-0212,Hospital Itagüí,Losa, Mezclas Del Valle,21,2026-03-05,14,150,"363,6",11.1,24.2,M. Cardona
+CIL-0131,Puente La Iguana,Losa,Premezclados Norte,28 MPa,2026-07-21,28,150,514.1,13.4,18.2,M. Cardona
+CIL-0967,Hospital Itagüí,Losa,Premezclados Norte,21,2026-05-13,28,100,156.7,8.9,22.7,L. Zapata
+CIL-1007,Colegio Bello Oriente,Columna,Concretera Andina,28,01/04/2026,2,150,634.7,13.6,31.9,L. Zapata
+CIL-0949,Torre Laureles,Viga,Concretera Andina,28,2026-09-17,28,150,541.4,13.5,21.5,A. Gomez
+CIL-0869,Colegio Bello Oriente,Columna,Mezclas Del Valle,28,2026-11-10,7,100,142.4,10.7,999.0,A. Gomez
+CIL-0828,Hospital Itagüí,Losa, Premezclados Norte,28,10/10/2026,28,150,507.6,14.0,19.1,M. Cardona
+CIL-0102,puente la iguana ,Columna,Concretera Andina,4000 psi,13/05/2026,28,100,"229,8",9.5,15.6,J. Restrepo
+CIL-0280,Vía Las Palmas,Zapata,Concretera Andina,21,25/11/2026,28,100,"130,4",8.3,999.0,J. Restrepo
+CIL-0964,Vía Las Palmas,Muro,Mezclas Del Valle,28,2026-06-15,28,150,592.5,7.0,sin dato,J. Restrepo
+CIL-0405,Vía Las Palmas,zapata ,Concretera Andina,3000 psi,2026-08-19,28,100,158.8,10.0,27.4,J. Restrepo
+CIL-0771,Torre Laureles,Viga,Premezclados Norte,28 MPa,27/04/2026,28,100,245.4,,15.9,A. Gomez
+CIL-0142,hospital itagüí ,Muro,Premezclados Norte,28,2026-07-06,28,150,540.0,12.3,15.1,M. Cardona
+CIL-0710,  Vía Las Palmas  ,Columna,concretera andina ,35,2026-08-13,28,100,3528.0,11.8,18.8,A. Gomez
+CIL-0758,Hospital Itagüí,Losa,Mezclas Del Valle,21,2026-06-12,28,150,437.9,6.5,22.7,J. Restrepo
+CIL-0287,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-11-20,7,150,307.7,20.5,24.6,A. Gomez
+CIL-0552,Torre Laureles,Columna,Premezclados Norte,35,07/07/2026,28,150,"659,1",16.1,999.0,L. Zapata
+CIL-0833,Hospital Itagüí,Viga,Mezclas Del Valle,4000 psi,01/06/2026,14,150,493.4,9.7,27.1,L. Zapata
+CIL-0605,Hospital Itagüí,Muro,Mezclas Del Valle,21 MPa,23/05/2026,28,100,171.6,11.1,18.1,L. Zapata
+CIL-1037,Hospital Itagüí,VIGA,Premezclados Norte,28,2026-06-25,28,100,257.8,9.4,29.1,J. Restrepo
+CIL-0699,Vía Las Palmas,Columna,Mezclas Del Valle,28,02/05/2026,7,150,-,10.5,25.3,J. Restrepo
+CIL-0892,Vía Las Palmas,Viga,Concretera Andina,28,11/05/2026,14,150,"443,7",12.0,-,L. Zapata
+CIL-0940,Hospital Itagüí,Zapata,Mezclas Del Valle,21,2026-10-05,28,150,337.5,10.5,18.0,A. Gomez
+CIL-0183,Torre Laureles,Muro,Concretera Andina,21,2026-08-18,28,100,"186,8","7,8",19.4,J. Restrepo
+CIL-0742,Vía Las Palmas,  Muro  ,Mezclas Del Valle,28,12/09/2026,28,150,-,9.8,25.0,M. Cardona
+CIL-0534,Vía Las Palmas,Viga,Concretera Andina,28,07/02/2026,14,100,267.1,N/A,22.1,M. Cardona
+CIL-0455,TORRE LAURELES,Viga, Concretera Andina,28,2026-04-20,28,150,"609,8",10.5,17.1,A. Gomez
+CIL-0451,Vía Las Palmas,Viga,Concretera Andina,28,2026-02-19,28,150,550.1,10.0,24.5,A. Gomez
+CIL-0210,HOSPITAL ITAGÜÍ,Muro,Mezclas Del Valle,21,24/11/2026,7,100,110.4,12.9,24.2,M. Cardona
+CIL-0254,Vía Las Palmas,Muro,Mezclas Del Valle,3000 psi,15/09/2026,14,150,328.5,9.5,18.6,J. Restrepo
+CIL-1021,Vía Las Palmas,Losa,Mezclas Del Valle,3000 psi,2026-09-08,28,100,180.2,11.6,23.9,M. Cardona
+CIL-1169,Torre Laureles,Viga,Premezclados Norte,28 MPa,22/08/2026,28,150,549.8,6.9,28.9,J. Restrepo
+CIL-1027,COLEGIO BELLO ORIENTE,Losa,Concretera Andina,28,28/09/2026,14,150,545.1,,23.4,L. Zapata
+CIL-0814,Torre Laureles,Columna,Premezclados Norte,35,2026-09-19,28,150,"668,7","6,7",22.5,L. Zapata
+CIL-0214,Vía Las Palmas,  Muro  ,Concretera Andina,28 MPa,2026-09-02,28,100,289.5,10.2,25.1,A. Gomez
+CIL-0727,Hospital Itagüí,Losa,Premezclados Norte,21,2026-05-20,7,150,246.7,8.2,25.6,A. Gomez
+CIL-0790,Vía Las Palmas, Viga,Mezclas Del Valle,28,15/04/2026,14,100,204.4,8.9,23.3,M. Cardona
+CIL-0862,Hospital Itagüí,Muro,Mezclas Del Valle,21,2026-10-29,2,100,101.1,7.5,18.9,J. Restrepo
+CIL-0336,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-05-02,7,150,333.8,14.4,19.6,A. Gomez
+CIL-0715,Colegio Bello Oriente,Columna,mezclas del valle ,35,20/10/2026,7,150,372.7,15.7,28.3,L. Zapata
+CIL-0891,Vía Las Palmas,Viga,Concretera Andina,28,2026-08-08,28,150,570.2,10.7,27.9,M. Cardona
+CIL-0595,Vía Las Palmas,Muro,Concretera Andina,21,16/02/2026,28,150,491.6,7.6,20.7,L. Zapata
+CIL-0564,Puente La Iguana,LOSA,PREMEZCLADOS NORTE,21,26/05/2026,28,150,407.8,10.9,27.9,A. Gomez
+CIL-0615,puente la iguana , Columna,Concretera Andina,4000 psi,2026-09-09,28,150,733.0,7.6,999.0,A. Gomez
+CIL-0903,Hospital Itagüí,Viga,Premezclados Norte,4000 psi,2026-04-01,7,150,393.1,13.6,20.6,L. Zapata
+CIL-0138,Puente La Iguana,Zapata,  Concretera Andina  ,21,2026-02-16,28,150,403.9,10.2,23.9,L. Zapata
+CIL-0235,Torre Laureles,Columna, Premezclados Norte,35,2026-06-19,28,150,749.4,11.8,20.7,A. Gomez
+CIL-0012,COLEGIO BELLO ORIENTE,Columna,Mezclas Del Valle,35,13/06/2026,28,150,631.1,16.6,sin dato,J. Restrepo
+CIL-0645,Puente La Iguana,Columna,Concretera Andina,35,2026-11-23,28,100,326.1,10.6,22.6,M. Cardona
+CIL-0288,Hospital Itagüí,Viga,Premezclados Norte,28,2026-03-24,28,150,567.0,9.3,22.7,A. Gomez
+CIL-0984,Colegio Bello Oriente,Muro,Mezclas Del Valle,21,2026-11-20,28,150,"381,7",7.6,25.5,M. Cardona
+CIL-0081,Puente La Iguana,Muro,Concretera Andina,21,2026-02-17,28,150,"468,7",8.6,17.7,J. Restrepo
+CIL-0494,Torre Laureles,Muro,Concretera Andina,21,19/03/2026,28,150,460.0,"7,7",25.5,M. Cardona
+CIL-0310,Puente La Iguana,  Columna  ,Concretera Andina,35,2026-03-19,28,150,618.5,11.0,-,J. Restrepo
+CIL-1113,Puente La Iguana,Muro,Concretera Andina,21 MPa,18/08/2026,28,150,341.7,12.9,21.2,L. Zapata
+CIL-0211,Torre Laureles,Columna,Premezclados Norte,4000 psi,2026-04-01,28,15,596.5,9.8,20.3,J. Restrepo
+CIL-0088,Colegio Bello Oriente,Viga,concretera andina ,28,2026-08-26,7,150,304.3,150.0,24.4,A. Gomez
+CIL-1199,Vía Las Palmas,Losa,Concretera Andina,21,28/07/2026,7,150,-,12.4,23.9,L. Zapata
+CIL-1006,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-10-17,28,100,259.2,11.4,17.2,J. Restrepo
+CIL-0631,Torre Laureles,Losa,Premezclados Norte,3000 psi,27/04/2026,28,150,4254.0,10.2,19.7,J. Restrepo
+CIL-0841,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-04-30,28,150,"481,6",16.5,23.3,J. Restrepo
+CIL-0776,Hospital Itagüí,Zapata,Mezclas Del Valle,21,2026-11-18,28,100,166.8,9.7,25.9,M. Cardona
+CIL-1182,Torre Laureles,Columna,Concretera Andina,28,18/08/2026,28,100,"239,7",12.6,21.9,J. Restrepo
+CIL-0706,Hospital Itagüí,Muro,Mezclas Del Valle,28,15/04/2026,14,100,219.6,"14,0",18.1,M. Cardona
+CIL-0596,Colegio Bello Oriente,Muro,Mezclas Del Valle,28,2026-11-20,28,150,477.4,12.6,22.7,A. Gomez
+CIL-0167,Torre Laureles,Viga,PREMEZCLADOS NORTE,28,2026-10-19,28,150,"549,9",8.9,17.2,M. Cardona
+CIL-0805,Vía Las Palmas,Losa,Concretera Andina,21,2026-10-14,28,100,0.0,12.3,26.1,L. Zapata
+CIL-0175,Torre Laureles,Zapata,Concretera Andina,21,2026-08-24,28,150,287.2,4.0,19.1,L. Zapata
+CIL-0031,Torre Laureles,columna ,  Premezclados Norte  ,28,21/05/2026,7,150,379.8,14.0,21.7,L. Zapata
+CIL-1133,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-03-30,28,100,253.2,14.4,20.6,M. Cardona
+CIL-0918,Colegio Bello Oriente,  Losa  ,Mezclas Del Valle,28,12/02/2026,28,150,509.6,12.5,19.9,J. Restrepo
+CIL-0208,Vía Las Palmas,Losa,Mezclas Del Valle,21,2026-09-23,28,15,422.6,11.1,26.8,A. Gomez
+CIL-0713,Torre Laureles,Columna,Concretera Andina,28,2026-10-15,14,150,508.7,9.1,23.7,M. Cardona
+CIL-0893,Hospital Itagüí,LOSA,Mezclas Del Valle,28,2026-04-06,28,100,238.7,10.3,18.5,A. Gomez
+CIL-0391,Puente La Iguana,  Columna  ,Concretera Andina,35,14/10/2026,7,150,449.9,11.9,28.6,L. Zapata
+CIL-0242,Puente La Iguana,Muro,CONCRETERA ANDINA,28,25/05/2026,7,150,405.6,13.2,19.4,A. Gomez
+CIL-0279,Puente La Iguana,Columna,Concretera Andina,28,2026-08-24,28,100,"219,5",10.5,999.0,A. Gomez
+CIL-0427,Torre Laureles,Losa,Concretera Andina,28,2026-06-09,28,150,674.1,10.4,999.0,M. Cardona
+CIL-0970,Hospital Itagüí,Muro,Mezclas Del Valle,21,13/03/2026,28,100,189.5,8.1,23.0,M. Cardona
+CIL-0647,HOSPITAL ITAGÜÍ,ZAPATA,PREMEZCLADOS NORTE,21,2026-06-20,28,150,447.3,12.5,26.2,A. Gomez
+CIL-0419,Torre Laureles,Losa,Premezclados Norte,21,31/08/2026,28,150,431.1,9.8,18.4,J. Restrepo
+CIL-1000,Puente La Iguana,Columna,Concretera Andina,35,10/06/2026,28,150,778.6,10.7,21.8,J. Restrepo
+CIL-0407,Vía Las Palmas,Losa,Concretera Andina,21,2026-08-19,2,100,-,"7,2",20.7,L. Zapata
+CIL-0063,Torre Laureles,Columna,Premezclados Norte,35,11/06/2026,28,150,739.0,7.3,22.4,A. Gomez
+CIL-1109,Vía Las Palmas,Losa,Concretera Andina,21 MPa,2026-09-11,7,150,254.4,14.3,23.6,A. Gomez
+CIL-1107,Colegio Bello Oriente,Losa,Concretera Andina,28,2026-09-24,28,100,234.8,15.3,24.2,J. Restrepo
+CIL-0368,VÍA LAS PALMAS,Columna,Concretera Andina,28,2026-08-15,28,150,454.7,9.7,21.0,M. Cardona
+CIL-0546,Hospital Itagüí,Viga,Mezclas Del Valle,28,25/03/2026,28,100,221.7,16.1,18.8,A. Gomez
+CIL-0847,Colegio Bello Oriente,Viga,Concretera Andina,4000 psi,2026-08-21,28,15,518.0,19.5,23.7,L. Zapata
+CIL-1125,Vía Las Palmas,Viga,Mezclas Del Valle,28,17/03/2026,28,150,609.4,14.2,24.5,J. Restrepo
+CIL-1167,Torre Laureles,VIGA,Concretera Andina,28,18/11/2026,14,100,219.7,10.4,-,L. Zapata
+CIL-0010,Torre Laureles,Viga,Concretera Andina,28,2026-06-03,7,150,"498,8",9.1,23.7,L. Zapata
+CIL-0103,Puente La Iguana,Columna,Concretera Andina,35,2026-02-05,14,150,483.2,5.1,20.0,J. Restrepo
+CIL-0304,Hospital Itagüí, Columna,Premezclados Norte,35,26/05/2026,28,150,655.8,12.1,20.2,M. Cardona
+CIL-0209,Puente La Iguana,Zapata,Premezclados Norte,21,12/05/2026,0,100,"167,6",14.1,19.4,L. Zapata
+CIL-0213,Torre Laureles,Losa,Premezclados Norte,4000 psi,14/02/2026,28,150,554.7,14.0,29.8,J. Restrepo
+CIL-0332,Puente La Iguana,Columna,Premezclados Norte,35,2026-05-08,28,100,329.0,"9,8",21.7,A. Gomez
+CIL-0764,Puente La Iguana,Columna,concretera andina ,35,2026-11-11,28,150,768.8,"9,9",24.6,J. Restrepo
+CIL-0377,Puente La Iguana,Viga,Concretera Andina,28,29/09/2026,28,100,189.3,11.7,22.7,A. Gomez
+CIL-0138,Puente La Iguana,Zapata,  Concretera Andina  ,21,2026-02-16,28,150,403.9,10.2,23.9,L. Zapata
+CIL-0322,Torre Laureles,Muro,Premezclados Norte,21,2026-03-16,28,150,389.4,11.6,26.0,M. Cardona
+CIL-0389,Hospital Itagüí,Columna,Mezclas Del Valle,35,2026-05-19,7,100,"188,0",15.5,23.5,J. Restrepo
+CIL-0314,Hospital Itagüí,Zapata,Premezclados Norte,21,20/02/2026,28,150,"359,4",10.2,-,M. Cardona
+CIL-0361,Puente La Iguana,Viga,premezclados norte ,28 MPa,2026-10-08,14,150,507.8,12.8,19.8,L. Zapata
+CIL-0516,Colegio Bello Oriente,Losa,Concretera Andina,28,2026-09-17,14,150,318.6,17.5,20.9,L. Zapata
+CIL-0122,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-06-13,7,150,"2856,0",15.9,21.0,A. Gomez
+CIL-0702,Torre Laureles,Zapata,Premezclados Norte,21,2026-05-11,14,150,"386,8",9.0,28.3,L. Zapata
+CIL-1185,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-02-19,28,100,"126,7",18.0,14.4,J. Restrepo
+CIL-0753,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-07-30,7,150,382.1,10.4,15.3,M. Cardona
+CIL-1049,Hospital Itagüí,Zapata,Premezclados Norte,21,2026-09-29,14,100,171.5,"6,3",18.8,M. Cardona
+CIL-0942,Puente La Iguana,Zapata,Concretera Andina,3000 psi,17/10/2026,28,150,"450,2","13,3",19.9,J. Restrepo
+CIL-0632,Puente La Iguana,Columna,Concretera Andina,28,2026-02-24,14,100,229.7,8.2,24.4,M. Cardona
+CIL-0476,Puente La Iguana,Viga,Concretera Andina,28,2026-09-25,28,150,522.5,N/A,19.6,A. Gomez
+CIL-0662,Puente La Iguana,Zapata,Premezclados Norte,21,17/06/2026,7,150,286.7,10.6,13.1,A. Gomez
+CIL-0095,Colegio Bello Oriente,Muro,Mezclas Del Valle,28,29/04/2026,28,100,244.8,13.6,22.0,A. Gomez
+CIL-0073,Puente La Iguana,Viga,Premezclados Norte,28,2026-07-01,28,150,581.7,10.7,25.8,A. Gomez
+CIL-1039,Vía Las Palmas,Losa,Mezclas Del Valle,28,2026-07-06,28,150,"499,3",11.6,22.1,A. Gomez
+CIL-0362,COLEGIO BELLO ORIENTE,Losa,MEZCLAS DEL VALLE,28,24/06/2026,28,150,"585,4",13.1,28.4,J. Restrepo
+CIL-0155,Torre Laureles,Viga,  Premezclados Norte  ,28 MPa,20/11/2026,7,150,419.1,10.6,22.4,J. Restrepo
+CIL-0530,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,2026-02-10,7,150,434.3,17.0,23.2,M. Cardona
+CIL-1175,Colegio Bello Oriente,Losa,Concretera Andina,28,07/03/2026,28,150,535.4,19.4,21.1,M. Cardona
+CIL-0260,Torre Laureles,Losa,concretera andina ,21,21/04/2026,28,150,4525.0,8.2,20.8,M. Cardona
+CIL-0404,Torre Laureles,Losa,Premezclados Norte,28,15/05/2026,7,150,381.9,10.5,23.8,L. Zapata
+CIL-0300,Puente La Iguana,Viga,Premezclados Norte,28,2026-04-06,7,150,368.8,9.3,22.6,L. Zapata
+CIL-0106,Vía Las Palmas,Losa,Concretera Andina,28,18/07/2026,280,150,"538,0",10.4,21.1,L. Zapata
+CIL-0459,Vía Las Palmas,Losa,Concretera Andina,21,2026-04-30,14,100,0.0,12.0,24.0,M. Cardona
+CIL-0017,Puente La Iguana,Losa,Premezclados Norte,28,2026-06-27,28,10,254.4,12.5,18.9,J. Restrepo
+CIL-1066,Torre Laureles,Viga,Premezclados Norte,28,21/03/2026,14,100,"225,5",8.7,14.9,M. Cardona
+CIL-0654,Colegio Bello Oriente,Losa,Mezclas Del Valle,21,2026-10-26,28,150,328.6,16.4,18.9,M. Cardona
+CIL-0981,Puente La Iguana,Muro,Premezclados Norte,28,2026-06-18,7,150,353.8,13.1,15.6,J. Restrepo
+CIL-0109,Puente La Iguana,Viga,Concretera Andina,28,12/06/2026,28,15,575.1,12.5,17.6,A. Gomez
+CIL-0180,Vía Las Palmas,Columna,Concretera Andina,5000 psi,2026-07-11,28,150,635.8,11.2,22.9,M. Cardona
+CIL-0071,Hospital Itagüí,Columna,Mezclas Del Valle,28,2026-04-23,28,100,219.8,6.8,23.8,J. Restrepo
+CIL-0055,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-11-28,14,150,421.2,5.8,21.1,J. Restrepo
+CIL-0956,Hospital Itagüí,Columna, Premezclados Norte,28,07/10/2026,7,150,"373,7",11.2,23.8,L. Zapata
+CIL-0836,Torre Laureles,Zapata,Premezclados Norte,21,2026-09-30,7,100,122.8,sin dato,20.0,L. Zapata
+CIL-0784,Colegio Bello Oriente,Losa,Concretera Andina,28 MPa,2026-03-02,28,150,436.1,17.2,20.8,A. Gomez
+CIL-0403,Hospital Itagüí,Muro,Mezclas Del Valle,28,2026-11-13,28,100,"2188,0",13.5,31.6,L. Zapata
+CIL-0413,Vía Las Palmas,Muro,Concretera Andina,28,2026-10-22,28,150,"606,9",11.5,22.0,L. Zapata
+CIL-1024,Colegio Bello Oriente,Muro,Mezclas Del Valle,21,2026-04-07,28,150,324.3,"15,8",29.5,A. Gomez
+CIL-0741,Vía Las Palmas,Zapata,CONCRETERA ANDINA,21,21/03/2026,28,150,452.0,11.0,22.6,L. Zapata
+CIL-0691,Torre Laureles,Columna,Concretera Andina,28,2026-02-02,28,100,"219,7",14.0,19.4,J. Restrepo
+CIL-0371,Torre Laureles,Columna,Concretera Andina,28,2026-06-11,28,150,585.6,10.8,20.7,L. Zapata
+CIL-0625,Vía Las Palmas,Losa,Mezclas Del Valle,28,2026-05-28,28,100,230.4,14.2,21.5,A. Gomez
+CIL-1166,Puente La Iguana,Viga,Concretera Andina,28,2026-11-05,28,100,"196,6",8.5,18.6,A. Gomez
+CIL-0308,Puente La Iguana,zapata ,Concretera Andina,21,2026-08-17,28,150,384.9,12.4,22.7,J. Restrepo
+CIL-0701,Colegio Bello Oriente,Viga,Concretera Andina,4000 psi,09/02/2026,28,150,"573,8",20.3,25.0,A. Gomez
+CIL-0726,Vía Las Palmas,Columna, Concretera Andina,28,2026-11-17,28,150,"591,7",10.7,20.7,J. Restrepo
+CIL-0750,COLEGIO BELLO ORIENTE,Losa,Mezclas Del Valle,21,01/06/2026,28,150,429.2,12.6,21.7,L. Zapata
+CIL-0461,Vía Las Palmas,Columna,Concretera Andina,28,28/03/2026,28,150,510.5,12.8,19.8,L. Zapata
+CIL-0968,Torre Laureles,Columna,Premezclados Norte,28,2026-02-26,28,150,557.0,11.3,22.8,M. Cardona
+CIL-0617,Torre Laureles,Losa,Concretera Andina,28 MPa,2026-09-17,7,150,356.9,12.0,19.9,M. Cardona
+CIL-0756,Vía Las Palmas,Muro,Concretera Andina,28 MPa,13/02/2026,7,100,"1569,0",8.4,24.3,L. Zapata
+CIL-0923,Puente La Iguana,Muro,Concretera Andina,3000 psi,2026-06-17,28,150,"376,9",9.7,23.0,M. Cardona
+CIL-0666,Colegio Bello Oriente,Viga,  Concretera Andina  ,28,2026-06-03,7,100,"163,4",13.3,22.5,L. Zapata
+CIL-1035,Colegio Bello Oriente,Viga, Mezclas Del Valle,28,2026-05-01,7,150,439.6,8.9,16.0,M. Cardona
+CIL-0294,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-03-20,7,150,"301,1",21.1,28.9,L. Zapata
+CIL-1029,Colegio Bello Oriente,Muro,Concretera Andina,28,2026-07-04,28,150,505.2,20.1,27.9,M. Cardona
+CIL-0780,Hospital Itagüí,Viga,  Premezclados Norte  ,28,2026-04-20,14,150,528.7,9.8,23.2,J. Restrepo
+CIL-0930,Torre Laureles,Columna,Concretera Andina,28,08/04/2026,28,150,486.9,4.4,24.1,M. Cardona
+CIL-1102,Colegio Bello Oriente,Losa,Concretera Andina,4000 psi,05/08/2026,28,150,512.7,17.3,19.7,J. Restrepo
+CIL-0475,Hospital Itagüí,Muro,Mezclas Del Valle,21,16/02/2026,28,100,173.7,-,18.6,L. Zapata
+CIL-0533,Torre Laureles,Columna,Premezclados Norte,4000 psi,29/04/2026,7,100,152.0,9.3,22.6,A. Gomez
+CIL-0743,Torre Laureles,zapata ,CONCRETERA ANDINA,21,05/05/2026,28,100,251.4,"9,2",21.8,L. Zapata
+CIL-0472,hospital itagüí ,Columna, Mezclas Del Valle,28,2026-11-23,28,150,486.9,9.1,24.7,M. Cardona
+CIL-0369,Torre Laureles,Columna,Concretera Andina,35,2026-11-25,7,150,"462,5",9.9,28.1,J. Restrepo
+CIL-0868,Puente La Iguana,Losa,Concretera Andina,21,2026-09-11,28,150,414.5,12.9,18.5,A. Gomez
+CIL-0320,Torre Laureles,Muro,Concretera Andina,4000 psi,2026-07-08,7,150,,9.7,19.8,A. Gomez
+CIL-1152,  Torre Laureles  ,Zapata,Concretera Andina,21,2026-02-03,28,150,"482,0",10.5,15.6,A. Gomez
+CIL-1084,Torre Laureles,Muro,Concretera Andina,28 MPa,26/02/2026,14,100,234.6,10.0,19.7,L. Zapata
+CIL-0411,VÍA LAS PALMAS,Viga,Mezclas Del Valle,28,05/10/2026,14,150,461.6,12.3,17.9,A. Gomez
+CIL-0188,Vía Las Palmas,Columna,Mezclas Del Valle,28,2026-09-22,2,150,"505,4",9.8,29.4,L. Zapata
+CIL-0337,Colegio Bello Oriente,Losa,Concretera Andina,28,2026-02-28,28,150,620.6,13.1,21.8,J. Restrepo
+CIL-0042,Colegio Bello Oriente,Muro,Mezclas Del Valle,28,2026-09-25,28,150,518.5,10.8,999.0,L. Zapata
+CIL-0856,Puente La Iguana,Columna,Premezclados Norte,28,26/08/2026,14,150,"510,1",12.8,20.1,L. Zapata
+CIL-0108,Vía Las Palmas,Losa,Concretera Andina,21 MPa,2026-02-04,28,100,160.8,12.3,22.3,L. Zapata
+CIL-0090,  Torre Laureles  ,Zapata,Concretera Andina,21,01/08/2026,7,150,338.5,11.0,17.8,A. Gomez
+CIL-0515,Hospital Itagüí,Columna,Mezclas Del Valle,4000 psi,05/02/2026,28,150,467.7,10.2,14.5,J. Restrepo
+CIL-0333,Hospital Itagüí,Viga,Mezclas Del Valle,28,22/08/2026,7,150,"329,5",11.0,21.2,A. Gomez
+CIL-0884,Colegio Bello Oriente,Muro,mezclas del valle ,21,2026-11-03,7,150,209.1,17.6,22.0,M. Cardona
+CIL-0132,Hospital Itagüí,Viga,Mezclas Del Valle,28,10/04/2026,28,150,"526,5",10.8,999.0,M. Cardona
+CIL-1065,Torre Laureles,Muro,Concretera Andina,28,2026-08-04,28,150,681.5,10.0,22.3,A. Gomez
+CIL-0974,Hospital Itagüí,muro ,Mezclas Del Valle,21 MPa,22/06/2026,28,100,163.2,6.5,19.6,L. Zapata
+CIL-0479,Puente La Iguana,Columna,PREMEZCLADOS NORTE,35,2026-05-12,7,15,"444,4",9.6,20.7,L. Zapata
+CIL-0736,Puente La Iguana,Losa,Concretera Andina,21,2026-06-06,28,150,444.8,10.6,20.0,A. Gomez
+CIL-0939,Vía Las Palmas,Columna,Mezclas Del Valle,28,11/05/2026,28,150,629.8,7.1,24.9,A. Gomez
+CIL-0252,Torre Laureles,Losa,Concretera Andina,21,28/04/2026,14,100,152.3,6.9,16.9,M. Cardona
+CIL-0309,Vía Las Palmas,Viga,Concretera Andina,28,2026-06-22,28,150,487.8,12.0,23.8,J. Restrepo
+CIL-0583,  Torre Laureles  ,Muro,Premezclados Norte,28 MPa,21/08/2026,28,150,554.1,10.4,28.7,L. Zapata
+CIL-0506,Vía Las Palmas,Columna,Mezclas Del Valle,35,2026-06-26,28,150,"628,0",15.8,21.2,J. Restrepo
+CIL-0393,Vía Las Palmas,Zapata,mezclas del valle ,21,2026-06-09,7,100,"123,1",12.3,24.5,A. Gomez
+CIL-0948,Hospital Itagüí,Columna,Premezclados Norte,35,2026-07-14,14,150,"635,4",13.5,26.3,A. Gomez
+CIL-0816,Hospital Itagüí, Columna,MEZCLAS DEL VALLE,5000 psi,2026-04-24,14,150,600.5,12.7,19.9,L. Zapata
+CIL-0146,Torre Laureles,Viga,Concretera Andina,28 MPa,21/07/2026,14,150,484.9,"12,0",32.0,M. Cardona
+CIL-0200,Colegio Bello Oriente,Losa,Concretera Andina,21,2026-07-16,28,150,"349,5",13.7,27.2,J. Restrepo
+CIL-0283,Colegio Bello Oriente,Zapata,Mezclas Del Valle,3000 psi,2026-06-24,7,150,279.4,13.1,24.1,A. Gomez
+CIL-0656,Hospital Itagüí,Columna,Mezclas Del Valle,28 MPa,2026-06-01,28,150,575.8,"10,4",16.1,A. Gomez
+CIL-0800,Hospital Itagüí,Columna,Mezclas Del Valle,28,2026-02-19,28,150,540.7,10.2,25.0,J. Restrepo
+CIL-1034,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,2026-06-20,28,150,"599,2",18.3,23.1,M. Cardona
+CIL-1197,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-09-21,14,150,366.1,16.8,23.6,A. Gomez
+CIL-0608,Colegio Bello Oriente,LOSA,Concretera Andina,21,2026-10-20,28,150,380.1,14.9,18.2,J. Restrepo
+CIL-0145,Puente La Iguana,Losa,Concretera Andina,28,2026-10-06,7,100,139.7,13.1,20.5,J. Restrepo
+CIL-0490,Puente La Iguana,Viga,Premezclados Norte,28,23/06/2026,28,150,"545,8",10.6,21.3,L. Zapata
+CIL-0125,Vía Las Palmas,Viga,Mezclas Del Valle,4000 psi,18/03/2026,28,150,609.3,5.9,21.4,J. Restrepo
+CIL-0204,Torre Laureles,Losa,Concretera Andina,28 MPa,2026-04-18,14,150,423.8,12.7,21.1,M. Cardona
+CIL-1117,Puente La Iguana,Losa,Premezclados Norte,28 MPa,17/03/2026,28,15,546.1,8.9,26.1,A. Gomez
+CIL-0729,Hospital Itagüí,Viga,Premezclados Norte,28 MPa,04/04/2026,28,100,243.7,8.8,30.5,L. Zapata
+CIL-1040,Vía Las Palmas,Columna, Concretera Andina,28,2026-11-02,7,100,185.5,8.1,19.7,A. Gomez
+CIL-0714,Vía Las Palmas,Viga,Concretera Andina,28,2026-04-30,7,100,"121,6","12,5",20.8,A. Gomez
+CIL-1193,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,2026-09-25,28,150,649.8,12.6,26.4,L. Zapata
+CIL-0421,Vía Las Palmas,Viga,Mezclas Del Valle,4000 psi,2026-07-28,7,150,"310,3","10,7",20.2,L. Zapata
+CIL-0936, Hospital Itagüí,Columna,  Mezclas Del Valle  ,4000 psi,2026-05-11,7,150,355.8,7.0,26.9,A. Gomez
+CIL-0218,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-06-05,28,100,264.1,17.6,24.7,M. Cardona
+CIL-0901,Puente La Iguana, Muro,Concretera Andina,28,2026-05-25,14,100,217.7,-,19.5,A. Gomez
+CIL-0652,Torre Laureles,Losa,Premezclados Norte,28 MPa,21/03/2026,28,150,N/A,14.8,21.0,L. Zapata
+CIL-0366,Hospital Itagüí,Columna,Premezclados Norte,4000 psi,11/04/2026,28,100,2791.0,8.7,30.6,A. Gomez
+CIL-1111,Hospital Itagüí, Losa,Premezclados Norte,28,2026-04-11,7,150,380.1,"9,4",27.0,L. Zapata
+CIL-0687,Vía Las Palmas,Losa,Concretera Andina,21,21/02/2026,7,150,199.6,14.8,26.5,J. Restrepo
+CIL-0326,Vía Las Palmas,Columna,Mezclas Del Valle,28 MPa,07/03/2026,28,150,530.4,sin dato,26.1,L. Zapata
+CIL-0778,Vía Las Palmas,Losa, Mezclas Del Valle,28,23/07/2026,28,150,473.6,10.5,22.3,J. Restrepo
+CIL-0099,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-10-16,28,150,476.5,13.6,19.5,J. Restrepo
+CIL-0252,Torre Laureles,Losa,Concretera Andina,21,28/04/2026,14,100,152.3,6.9,16.9,M. Cardona
+CIL-1071,Puente La Iguana,Losa,Concretera Andina,28,2026-04-09,28,150,597.9,15.2,22.4,J. Restrepo
+CIL-0185,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-10-06,0,150,480.3,15.6,18.8,L. Zapata
+CIL-1055,Torre Laureles,Zapata,Premezclados Norte,21,2026-07-22,7,100,127.9,11.6,26.7,L. Zapata
+CIL-0417,Vía Las Palmas,Zapata,Concretera Andina,21,2026-10-20,28,150,453.3,8.4,21.5,M. Cardona
+CIL-1184,Vía Las Palmas,Zapata,Concretera Andina,21,2026-11-13,14,150,326.4,13.6,21.9,L. Zapata
+CIL-0668,Torre Laureles,Losa, Concretera Andina,21,21/05/2026,28,150,344.9,12.8,21.3,L. Zapata
+CIL-0097,Torre Laureles,Columna,Premezclados Norte,35,2026-07-08,28,100,341.8,N/A,21.4,L. Zapata
+CIL-0581,Puente La Iguana,Losa,Premezclados Norte,21,2026-06-29,28,150,430.8,11.6,23.3,M. Cardona
+CIL-1141,Puente La Iguana,viga ,Concretera Andina,28,29/06/2026,7,150,389.8,10.9,26.7,L. Zapata
+CIL-0601,PUENTE LA IGUANA,columna ,Premezclados Norte,28,2026-09-11,7,150,399.3,8.9,20.3,M. Cardona
+CIL-0024,VÍA LAS PALMAS,Columna,Mezclas Del Valle,35,03/02/2026,14,150,587.2,11.8,20.6,L. Zapata
+CIL-0450,Torre Laureles,Viga,Premezclados Norte,28,01/10/2026,28,150,617.7,"9,8",19.7,A. Gomez
+CIL-1083,Colegio Bello Oriente,Columna,  Mezclas Del Valle  ,28,04/04/2026,7,150,"404,4",11.4,27.8,J. Restrepo
+CIL-0541,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-07-28,28,100,175.1,sin dato,22.2,M. Cardona
+CIL-0147,PUENTE LA IGUANA,Muro,Premezclados Norte,28 MPa,2026-02-17,14,100,196.8,12.7,15.3,M. Cardona
+CIL-1091,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-06-09,28,100,262.2,10.1,19.3,L. Zapata
+CIL-0793,Torre Laureles,viga , Concretera Andina,28 MPa,2026-02-13,28,150,-587.3,10.6,999.0,L. Zapata
+CIL-1138,Vía Las Palmas,Losa,Mezclas Del Valle,28,2026-09-12,28,150,498.9,10.4,24.0,M. Cardona
+CIL-0840,Torre Laureles,Viga,Premezclados Norte,28,26/05/2026,28,150,568.4,-1.0,26.1,A. Gomez
+CIL-0538,Torre Laureles,Viga,Premezclados Norte,28 MPa,2026-11-19,28,100,230.3,10.8,24.8,J. Restrepo
+CIL-0488,Torre Laureles,Columna,Premezclados Norte,28,15/05/2026,28,150,547.5,11.7,19.2,L. Zapata
+CIL-0498,Hospital Itagüí,Viga,Mezclas Del Valle,28,29/10/2026,28,150,403.1,14.0,25.5,J. Restrepo
+CIL-0888,Hospital Itagüí,Columna,Mezclas Del Valle,28,07/08/2026,28,150,"394,7",6.4,19.1,L. Zapata
+CIL-1017,Vía Las Palmas,Losa,Concretera Andina,21 MPa,2026-05-09,7,100,128.7,N/A,15.5,L. Zapata
+CIL-0610,Colegio Bello Oriente,Columna,Concretera Andina,28,2026-04-08,28,100,280.5,12.4,23.7,M. Cardona
+CIL-0618,Torre Laureles,Muro,Premezclados Norte,21,2026-09-24,28,150,395.2,10.7,16.5,J. Restrepo
+CIL-0979,  Torre Laureles  ,Zapata,Concretera Andina,21,2026-02-10,28,150,418.0,9.9,22.6,L. Zapata
+CIL-0428,Colegio Bello Oriente,Columna,CONCRETERA ANDINA,35,2026-08-12,7,100,216.3,15.9,18.8,M. Cardona
+CIL-0029,Vía Las Palmas,Viga,  Concretera Andina  ,28,2026-06-04,28,150,632.2,"14,5",19.7,A. Gomez
+CIL-0500,Colegio Bello Oriente,VIGA,Concretera Andina,28,25/07/2026,28,100,169.7,21.1,18.4,A. Gomez
+CIL-0223,Puente La Iguana,Viga,Concretera Andina,28,18/08/2026,7,100,1494.0,9.5,23.5,M. Cardona
+CIL-0993,Vía Las Palmas,Losa,Mezclas Del Valle,28,2026-03-27,7,150,"340,4",11.9,20.3,J. Restrepo
+CIL-0181,Torre Laureles,Viga, Premezclados Norte,28,2026-03-03,14,15,496.1,8.6,18.7,A. Gomez
+CIL-0620,Puente La Iguana,MURO,Concretera Andina,28,07/08/2026,7,150,423.4,sin dato,25.2,A. Gomez
+CIL-0576,Puente La Iguana,Zapata,Concretera Andina,21,2026-03-05,28,150,497.0,7.4,17.9,L. Zapata
+CIL-1189,Puente La Iguana,Zapata,  Premezclados Norte  ,21,10/06/2026,28,150,326.0,5.9,24.7,J. Restrepo
+CIL-0579,Hospital Itagüí,Losa,Mezclas Del Valle,28,07/10/2026,28,100,244.8,7.6,21.0,A. Gomez
+CIL-0414,Torre Laureles,Losa,Premezclados Norte,28,07/05/2026,28,150,533.7,9.7,13.6,J. Restrepo
+CIL-1172,Torre Laureles,Columna,Concretera Andina,35,2026-10-24,28,150,"527,6","14,1",21.4,L. Zapata
+CIL-1131,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-06-23,7,150,255.7,20.4,20.2,J. Restrepo
+CIL-0384,Colegio Bello Oriente,Losa,Mezclas Del Valle,21,2026-10-16,14,150,321.5,9.8,22.5,J. Restrepo
+CIL-0521,Puente La Iguana,Zapata,Concretera Andina,21,2026-05-23,7,150,278.5,11.4,23.8,A. Gomez
+CIL-0672,Puente La Iguana,Viga,Premezclados Norte,28 MPa,2026-07-13,28,100,252.8,11.2,24.6,A. Gomez
+CIL-0697,Hospital Itagüí,Viga,Premezclados Norte,28,01/08/2026,14,150,440.5,sin dato,19.7,A. Gomez
+CIL-0478,Colegio Bello Oriente,Columna,Mezclas Del Valle,28,2026-04-01,7,100,161.0,13.9,18.3,M. Cardona
+CIL-1085,Puente La Iguana,Columna,Premezclados Norte,28 MPa,22/10/2026,28,150,600.1,sin dato,20.0,J. Restrepo
+CIL-1058,Hospital Itagüí,Losa,mezclas del valle ,21,2026-11-17,28,150,358.9,9.6,19.4,M. Cardona
+CIL-0819,Torre Laureles,Columna,Concretera Andina,5000 psi,2026-10-20,28,150,"723,4",9.1,21.9,M. Cardona
+CIL-1183,Torre Laureles,Columna,Concretera Andina,28,2026-07-13,7,15,354.5,"13,2",20.0,M. Cardona
+CIL-0716,Hospital Itagüí,Viga,premezclados norte ,28,01/10/2026,7,100,"169,4",9.7,19.3,J. Restrepo
+CIL-0808,Vía Las Palmas,Viga,Mezclas Del Valle,28,06/11/2026,7,150,295.6,12.4,21.0,A. Gomez
+CIL-1095,Colegio Bello Oriente,Losa,  Mezclas Del Valle  ,21,14/10/2026,14,10,157.7,9.3,16.8,J. Restrepo
+CIL-0343,Torre Laureles,Viga,Concretera Andina,28,24/09/2026,28,150,519.2,,22.3,L. Zapata
+CIL-1124,Hospital Itagüí,LOSA,premezclados norte ,4000 psi,11/04/2026,7,150,380.0,11.7,20.7,A. Gomez
+CIL-0719,Colegio Bello Oriente,Columna,Concretera Andina,35 MPa,24/07/2026,28,150,557.2,13.5,20.9,L. Zapata
+CIL-0535,Colegio Bello Oriente,Columna,Concretera Andina,28,13/08/2026,14,150,"430,1",17.4,26.0,A. Gomez
+CIL-0355,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-11-09,7,100,"133,6","18,4",23.7,J. Restrepo
+CIL-1053,Hospital Itagüí,Columna,Premezclados Norte,4000 psi,2026-06-25,2,100,244.7,15.3,26.1,M. Cardona
+CIL-0962,  Torre Laureles  ,Viga,Premezclados Norte,28,2026-02-02,28,100,247.0,13.7,24.8,J. Restrepo
+CIL-0829,Puente La Iguana,Viga,Premezclados Norte,28,14/05/2026,28,150,507.3,8.2,18.8,M. Cardona
+CIL-1098,Torre Laureles,Muro,Premezclados Norte,28,2026-04-09,7,150,394.2,14.2,20.0,J. Restrepo
+CIL-0220,Torre Laureles,Losa,Concretera Andina,21,2026-08-26,14,150,319.8,8.9,27.0,M. Cardona
+CIL-0040,Colegio Bello Oriente,Losa,  Concretera Andina  ,21,2026-03-11,14,100,"145,4",16.2,24.9,L. Zapata
+CIL-0739,Hospital Itagüí,Viga,Premezclados Norte,28,2026-08-04,7,150,386.5,12.9,17.0,L. Zapata
+CIL-0009,  Vía Las Palmas  ,Columna,Mezclas Del Valle,28,2026-09-26,28,100,220.5,9.0,23.0,A. Gomez
+CIL-1031,Torre Laureles,Losa,Concretera Andina,28,2026-07-15,7,100,166.8,9.8,22.6,J. Restrepo
+CIL-0649,Hospital Itagüí,Columna,Mezclas Del Valle,28,2026-03-09,28,15,636.3,12.0,28.2,A. Gomez
+CIL-0792,Hospital Itagüí,Losa,Premezclados Norte,21,2026-03-25,7,150,-264.8,14.2,sin dato,A. Gomez
+CIL-0069,Puente La Iguana, Viga,Premezclados Norte,28,2026-10-31,28,150,503.7,13.2,21.9,A. Gomez
+CIL-0987,Hospital Itagüí,Columna,MEZCLAS DEL VALLE,35,2026-08-19,28,150,"613,3","5,3",25.4,L. Zapata
+CIL-0303,Torre Laureles,Viga,Concretera Andina,28 MPa,19/06/2026,28,150,559.1,"10,5",20.3,L. Zapata
+CIL-0286,Hospital Itagüí,Zapata,Mezclas Del Valle,21 MPa,2026-05-21,14,150,403.1,12.7,24.0,L. Zapata
+CIL-0811,Vía Las Palmas,Viga,Concretera Andina,28,2026-07-16,28,150,510.7,10.4,20.3,A. Gomez
+CIL-0902,Torre Laureles,Columna,Concretera Andina,35,2026-09-19,14,100,"270,2",8.1,24.1,A. Gomez
+CIL-0080,TORRE LAURELES,Zapata,Concretera Andina,21,2026-11-14,14,100,144.6,14.8,24.8,J. Restrepo
+CIL-0788,Hospital Itagüí,Columna,Premezclados Norte,35,26/02/2026,14,100,288.5,10.4,24.9,L. Zapata
+CIL-1148,Vía Las Palmas,Columna,Mezclas Del Valle,28,10/11/2026,7,100,141.4,9.5,28.0,A. Gomez
+CIL-0824,Colegio Bello Oriente,Columna,CONCRETERA ANDINA,35,08/10/2026,28,150,N/A,14.3,23.7,A. Gomez
+CIL-0462,Puente La Iguana,Zapata,Concretera Andina,21,2026-09-04,14,150,395.6,11.0,23.1,J. Restrepo
+CIL-0435,Hospital Itagüí,Viga,Mezclas Del Valle,28,31/07/2026,28,150,398.0,sin dato,26.9,L. Zapata
+CIL-0060,Colegio Bello Oriente,Muro,Mezclas Del Valle,3000 psi,2026-02-28,28,150,395.5,17.0,26.5,J. Restrepo
+CIL-0890,Colegio Bello Oriente,  Viga  ,Mezclas Del Valle,28,27/08/2026,14,100,"173,7",N/A,23.1,L. Zapata
+CIL-0692,PUENTE LA IGUANA,Viga,Premezclados Norte,4000 psi,2026-07-22,7,150,400.0,10.0,27.7,J. Restrepo
+CIL-0747,Vía Las Palmas,Zapata,Concretera Andina,21,2026-08-03,28,100,154.0,9.2,23.2,L. Zapata
+CIL-0390,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,2026-02-03,7,100,102.3,20.3,26.5,A. Gomez
+CIL-1089,Colegio Bello Oriente,Losa,Concretera Andina,21,13/11/2026,28,15,481.6,15.8,23.8,A. Gomez
+CIL-0047,Torre Laureles,Muro,Concretera Andina,28,2026-05-26,7,150,321.7,12.1,27.5,L. Zapata
+CIL-0783,Torre Laureles, Losa,Premezclados Norte,28,2026-04-03,7,150,"384,5",10.0,19.6,A. Gomez
+CIL-0258,Hospital Itagüí,Viga,MEZCLAS DEL VALLE,28,13/02/2026,28,150,445.7,7.6,26.3,L. Zapata
+CIL-0231,Vía Las Palmas,Losa,Concretera Andina,21 MPa,05/10/2026,7,150,304.5,13.2,25.8,J. Restrepo
+CIL-0205,Colegio Bello Oriente,Columna,Mezclas Del Valle,28,27/11/2026,28,150,475.8,13.5,19.1,J. Restrepo
+CIL-0030,Torre Laureles,Viga,Premezclados Norte,28,2026-06-12,28,10,241.6,11.9,23.2,L. Zapata
+CIL-0068,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,2026-09-21,7,100,114.5,15.2,31.5,A. Gomez
+CIL-0022,  Hospital Itagüí  ,Columna,Mezclas Del Valle,35,2026-05-01,7,150,452.4,sin dato,26.4,M. Cardona
+CIL-0586,Torre Laureles,Zapata,Concretera Andina,21,2026-10-13,7,100,118.5,14.5,18.4,J. Restrepo
+CIL-1134,Colegio Bello Oriente,Columna,Mezclas Del Valle,28,11/08/2026,7,15,255.8,18.9,22.2,J. Restrepo
+CIL-1144,Torre Laureles, Viga,Concretera Andina,28,2026-10-09,28,150,408.4,7.8,sin dato,L. Zapata
+CIL-0284,Vía Las Palmas,Viga,Concretera Andina,28,2026-08-29,7,100,"209,4",4.7,27.5,L. Zapata
+CIL-0769,Vía Las Palmas,columna ,Mezclas Del Valle,35,2026-09-08,28,150,546.4,11.6,17.9,M. Cardona
+CIL-0199,Vía Las Palmas,zapata ,  Concretera Andina  ,21,2026-04-20,28,150,439.4,7.4,20.7,M. Cardona
+CIL-0460,Torre Laureles,Columna,Premezclados Norte,35,01/07/2026,7,150,"481,0",11.0,21.0,J. Restrepo
+CIL-1068,Hospital Itagüí,Losa,  Premezclados Norte  ,21,2026-08-27,28,150,"446,6",8.8,23.5,M. Cardona
+CIL-0518,Torre Laureles,  Columna  ,Premezclados Norte,5000 psi,2026-10-08,7,150,499.2,11.6,27.9,J. Restrepo
+CIL-0897,Colegio Bello Oriente,Muro,Mezclas Del Valle,21,2026-09-14,28,150,381.2,15.1,22.7,M. Cardona
+CIL-1063,Vía Las Palmas,Columna,Concretera Andina,28 MPa,2026-07-13,14,150,5577.0,12.3,23.0,J. Restrepo
+CIL-0482, Colegio Bello Oriente,Zapata,mezclas del valle ,21,2026-11-28,7,150,199.7,20.5,21.5,L. Zapata
+CIL-0613,Hospital Itagüí,Losa,  Mezclas Del Valle  ,28,2026-05-09,14,150,504.0,-,21.1,A. Gomez
+CIL-1170,Torre Laureles,Losa,Concretera Andina,21 MPa,24/02/2026,28,100,214.5,12.2,22.8,J. Restrepo
+CIL-0935,Puente La Iguana,Viga,Concretera Andina,28,2026-11-24,28,150,521.1,13.6,21.8,A. Gomez
+CIL-0258,Hospital Itagüí,Viga,Mezclas Del Valle,28,13/02/2026,28,150,445.7,7.6,26.3,L. Zapata
+CIL-0916,Vía Las Palmas,Viga, Concretera Andina,28,2026-02-14,28,100,271.7,7.5,22.7,J. Restrepo
+CIL-0085,Hospital Itagüí,Columna,Premezclados Norte,28,2026-02-05,28,150,586.2,9.1,26.6,M. Cardona
+CIL-0657,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,20/02/2026,28,150,"504,3",14.4,15.6,M. Cardona
+CIL-0233,Vía Las Palmas,Columna,Mezclas Del Valle,28 MPa,2026-02-16,14,150,509.5,"13,1",24.7,L. Zapata
+CIL-1018,Colegio Bello Oriente,Viga,mezclas del valle ,28 MPa,2026-06-15,28,150,459.7,-,22.1,L. Zapata
+CIL-0485,Puente La Iguana,Losa,Concretera Andina,28,2026-06-22,28,150,539.2,sin dato,22.0,A. Gomez
+CIL-1191,Torre Laureles,Muro,Premezclados Norte,21,2026-11-12,28,100,177.4,9.7,21.4,A. Gomez
+CIL-0044, Vía Las Palmas,Zapata,Concretera Andina,3000 psi,2026-11-26,7,150,"315,2",9.2,17.4,L. Zapata
+CIL-0598,Colegio Bello Oriente,Columna, Concretera Andina,35,15/06/2026,28,100,295.5,16.2,18.1,L. Zapata
+CIL-0234,VÍA LAS PALMAS,Viga,Concretera Andina,28,2026-05-19,28,150,"522,8","8,7",20.5,A. Gomez
+CIL-0746,Vía Las Palmas,Muro,Mezclas Del Valle,28,05/10/2026,28,150,449.5,13.6,18.4,A. Gomez
+CIL-0177,Puente La Iguana,  Zapata  ,Concretera Andina,21,09/07/2026,7,150,276.4,10.5,18.9,A. Gomez
+CIL-0401,Vía Las Palmas,Losa,Mezclas Del Valle,21,2026-08-28,7,150,255.2,9.3,23.9,L. Zapata
+CIL-0528,Puente La Iguana,muro ,Premezclados Norte,21,2026-07-27,14,100,177.9,"11,2",24.1,J. Restrepo
+CIL-0772,torre laureles ,Viga,Concretera Andina,28,2026-09-01,28,150,-,9.4,21.3,L. Zapata
+CIL-0127,Hospital Itagüí,Viga,mezclas del valle ,28,2026-04-02,7,150,358.1,sin dato,999.0,A. Gomez
+CIL-0474,Hospital Itagüí,Losa,Premezclados Norte,21,2026-05-28,28,150,395.6,"10,5",17.4,L. Zapata
+CIL-0971,Colegio Bello Oriente,Viga,concretera andina ,4000 psi,25/09/2026,7,150,379.1,17.0,14.7,J. Restrepo
+CIL-0703, Hospital Itagüí,Zapata,Mezclas Del Valle,21,19/03/2026,7,100,124.3,8.7,19.4,L. Zapata
+CIL-0549, Torre Laureles,Losa,Premezclados Norte,28,22/09/2026,14,150,525.0,10.4,17.1,J. Restrepo
+CIL-0709,Puente La Iguana,Muro,Concretera Andina,28,2026-10-09,7,15,354.0,"12,6",17.9,L. Zapata
+CIL-0066,Puente La Iguana,Losa,Premezclados Norte,21,2026-08-22,14,150,349.8,"11,5",24.3,L. Zapata
+CIL-0354,Torre Laureles, Muro,Premezclados Norte,4000 psi,2026-06-06,14,100,205.6,"12,4",25.4,J. Restrepo
+CIL-0249,Vía Las Palmas,Columna,Concretera Andina,35,2026-10-10,14,150,591.8,9.5,26.9,J. Restrepo
+CIL-0246,Vía Las Palmas,Losa,MEZCLAS DEL VALLE,21,2026-03-04,7,150,272.3,10.9,26.2,L. Zapata
+CIL-0285,Colegio Bello Oriente,Viga,Concretera Andina,28 MPa,2026-07-03,14,100,183.0,16.0,21.2,L. Zapata
+CIL-0267,Colegio Bello Oriente,Muro,Concretera Andina,28 MPa,2026-07-06,28,100,230.5,13.5,19.5,A. Gomez
+CIL-0036,Torre Laureles,Losa,Premezclados Norte,3000 psi,19/09/2026,7,150,292.7,12.5,21.8,L. Zapata
+CIL-0453,Colegio Bello Oriente,Columna,CONCRETERA ANDINA,35,2026-10-14,28,150,"532,5",15.6,22.8,M. Cardona
+CIL-0006,Vía Las Palmas,Zapata,Concretera Andina,21,2026-07-28,28,150,"371,6",10.8,16.1,A. Gomez
+CIL-0642,Vía Las Palmas,Muro,  Mezclas Del Valle  ,21 MPa,2026-03-03,14,150,396.3,8.8,25.9,L. Zapata
+CIL-1158,Vía Las Palmas,Viga,Concretera Andina,28,2026-09-02,7,150,"374,6",11.8,28.4,A. Gomez
+CIL-0567,Hospital Itagüí,Columna,premezclados norte ,28,2026-07-11,28,150,537.7,11.9,23.3,A. Gomez
+CIL-0760,Hospital Itagüí,Losa,Mezclas Del Valle,28,2026-10-15,28,150,480.7,,sin dato,A. Gomez
+CIL-0440,Puente La Iguana,Viga,Premezclados Norte,28 MPa,2026-04-06,14,150,"425,8",8.8,14.6,L. Zapata
+CIL-0941,Torre Laureles,Zapata,Premezclados Norte,21,2026-09-08,28,150,"426,3",9.5,18.1,J. Restrepo
+CIL-0253,Torre Laureles,Losa,Premezclados Norte,28 MPa,17/07/2026,28,150,512.5,10.4,18.3,M. Cardona
+CIL-0900,Colegio Bello Oriente,Viga,Concretera Andina,4000 psi,23/04/2026,28,150,555.6,19.1,24.2,L. Zapata
+CIL-0075,Puente La Iguana,Columna,Concretera Andina,35,2026-06-27,28,150,714.3,9.7,27.1,M. Cardona
+CIL-0863,Puente La Iguana,Viga,Premezclados Norte,28,2026-06-04,28,150,589.1,8.0,19.0,M. Cardona
+CIL-0256,Puente La Iguana,Zapata,Premezclados Norte,21,14/10/2026,28,150,"411,9","10,0",26.0,J. Restrepo
+CIL-0353,Colegio Bello Oriente,Losa,mezclas del valle ,28,12/09/2026,28,100,238.3,150.0,18.9,L. Zapata
+CIL-0623,Torre Laureles,Zapata,Premezclados Norte,21,2026-05-12,14,15,381.7,6.1,25.9,J. Restrepo
+CIL-1027,COLEGIO BELLO ORIENTE,Losa,Concretera Andina,28,28/09/2026,14,150,545.1,,23.4,L. Zapata
+CIL-1078,Torre Laureles,Muro,Premezclados Norte,28,2026-03-28,7,150,"375,5",10.4,21.3,M. Cardona
+CIL-0566,HOSPITAL ITAGÜÍ,Losa,Premezclados Norte,21,01/06/2026,14,150,367.4,7.4,15.3,J. Restrepo
+CIL-0215,Puente La Iguana,Columna,Concretera Andina,35,2026-09-18,7,150,479.3,10.9,16.2,A. Gomez
+CIL-0525,Hospital Itagüí,Columna,Mezclas Del Valle,28,2026-06-26,28,100,266.1,10.6,22.2,L. Zapata
+CIL-0065,Hospital Itagüí,Muro,Mezclas Del Valle,4000 psi,29/05/2026,7,100,188.0,11.2,17.5,M. Cardona
+CIL-0230,Puente La Iguana,LOSA,PREMEZCLADOS NORTE,21,2026-11-21,14,150,376.8,10.7,18.7,L. Zapata
+CIL-0365,Puente La Iguana,Muro,Premezclados Norte,21,2026-10-16,28,150,4044.0,7.6,18.9,L. Zapata
+CIL-0023,Colegio Bello Oriente,Losa,Mezclas Del Valle,28 MPa,2026-09-18,28,150,"443,4",17.4,24.1,A. Gomez
+CIL-0604,Vía Las Palmas,Columna,Mezclas Del Valle,35,2026-07-25,14,100,218.4,11.9,23.0,M. Cardona
+CIL-1025,Colegio Bello Oriente,Columna,Concretera Andina,35,2026-10-16,28,100,"346,1",15.5,20.9,J. Restrepo
+CIL-1164,Colegio Bello Oriente,VIGA,Concretera Andina,4000 psi,20/07/2026,28,150,"509,9",14.2,24.5,J. Restrepo
+CIL-0789,Torre Laureles,Losa,Concretera Andina,21,2026-02-20,28,150,456.8,11.8,21.6,L. Zapata
+CIL-0324,  Vía Las Palmas  ,Columna,Mezclas Del Valle,28,2026-09-18,14,100,197.7,10.4,18.1,L. Zapata
+CIL-1060,Torre Laureles,Columna,Premezclados Norte,28,2026-02-02,7,100,167.7,8.6,999.0,L. Zapata
+CIL-0035, Vía Las Palmas,Viga,Mezclas Del Valle,28,18/07/2026,14,150,435.7,10.8,20.6,A. Gomez
+CIL-0513,Colegio Bello Oriente,Muro,CONCRETERA ANDINA,28,24/04/2026,7,150,341.7,19.9,25.1,J. Restrepo
+CIL-0785,Puente La Iguana,Losa, Premezclados Norte,21,2026-10-16,7,150,"284,2",13.3,30.7,J. Restrepo
+CIL-0540,Puente La Iguana,Viga,Concretera Andina,4000 psi,2026-05-21,28,100,249.8,12.8,25.4,M. Cardona
+CIL-0931,Torre Laureles,Columna,Concretera Andina,35,2026-10-30,28,100,375.0,10.0,23.8,J. Restrepo
+CIL-0312,Puente La Iguana,Columna,CONCRETERA ANDINA,35 MPa,21/09/2026,28,150,"568,4",7.2,999.0,M. Cardona
+CIL-0062,Puente La Iguana,Losa,CONCRETERA ANDINA,21,2026-11-03,7,100,93.2,14.2,21.1,L. Zapata
+CIL-0599,Colegio Bello Oriente,Viga,Mezclas Del Valle,4000 psi,10/06/2026,28,150,561.5,15.6,18.1,A. Gomez
+CIL-0848,Torre Laureles,Viga,Concretera Andina,28 MPa,2026-06-20,28,150,578.8,"8,9",27.8,J. Restrepo
+CIL-0237,Hospital Itagüí,Columna,Mezclas Del Valle,28,05/06/2026,28,100,"228,9",13.9,30.4,L. Zapata
+CIL-0976,Hospital Itagüí,Zapata,Premezclados Norte,21,2026-11-07,28,100,205.4,11.1,14.1,M. Cardona
+CIL-0529,Colegio Bello Oriente,Losa,Concretera Andina,28,11/04/2026,28,150,405.7,"20,6",27.2,A. Gomez
+CIL-0329,  Colegio Bello Oriente  ,Losa,Mezclas Del Valle,21,2026-02-04,14,150,"335,0",17.5,19.8,A. Gomez
+CIL-0469,Hospital Itagüí,Viga,Premezclados Norte,28,2026-08-07,7,150,403.3,11.7,999.0,M. Cardona
+CIL-0507,Puente La Iguana,zapata ,Concretera Andina,21,2026-06-26,7,100,151.3,15.0,27.1,J. Restrepo
+CIL-1146,Puente La Iguana,Columna,Concretera Andina,35,22/05/2026,7,150,357.8,13.3,22.9,M. Cardona
+CIL-1165,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,03/06/2026,28,150,448.8,18.2,23.3,A. Gomez
+CIL-0467,Hospital Itagüí,Viga,Premezclados Norte,28,2026-06-13,28,150,553.2,12.6,29.0,J. Restrepo
+CIL-0775,Hospital Itagüí,Losa,Premezclados Norte,21,2026-11-07,14,150,359.0,11.4,24.2,A. Gomez
+CIL-0245,Hospital Itagüí,Columna,Premezclados Norte,35,2026-04-29,28,100,"289,9",11.4,18.4,L. Zapata
+CIL-0350,Vía Las Palmas,Viga,Concretera Andina,28,2026-07-17,28,100,207.6,11.3,24.6,M. Cardona
+CIL-0105,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-03-09,28,150,534.6,11.5,24.8,L. Zapata
+CIL-1136,Vía Las Palmas,Columna,Mezclas Del Valle,35,23/10/2026,14,150,"474,5",10.2,21.1,A. Gomez
+CIL-0439,Hospital Itagüí,Losa,Premezclados Norte,21,2026-04-04,28,150,418.4,9.5,22.8,J. Restrepo
+CIL-0002,Vía Las Palmas,Zapata,Concretera Andina,21,08/07/2026,28,150,"402,6",N/A,24.1,L. Zapata
+CIL-0313,Colegio Bello Oriente,Muro,Mezclas Del Valle,21,2026-07-02,28,150,366.0,16.3,23.5,L. Zapata
+CIL-1180,Vía Las Palmas,Viga,mezclas del valle ,28,2026-06-25,14,150,"453,8",11.7,19.6,J. Restrepo
+CIL-0228,Colegio Bello Oriente,Muro, Concretera Andina,4000 psi,2026-08-06,28,150,589.9,12.5,18.0,A. Gomez
+CIL-1097,Vía Las Palmas,Columna,Mezclas Del Valle,35,2026-06-05,7,150,448.2,13.2,24.9,L. Zapata
+CIL-0937,PUENTE LA IGUANA,Columna, Premezclados Norte,35,2026-07-25,28,150,737.0,"12,4",24.9,L. Zapata
+CIL-0178,Torre Laureles,COLUMNA,Concretera Andina,35,15/05/2026,28,15,740.6,9.8,20.7,J. Restrepo
+CIL-0206,Torre Laureles,Losa,Premezclados Norte,3000 psi,18/11/2026,7,150,"251,4",12.6,17.3,A. Gomez
+CIL-0259,Colegio Bello Oriente,  Muro  ,Mezclas Del Valle,28,24/03/2026,28,150,548.1,6.3,19.0,J. Restrepo
+CIL-0007,Torre Laureles,Viga,Premezclados Norte,28,2026-02-18,28,150,556.9,11.8,19.9,J. Restrepo
+CIL-0556,Hospital Itagüí,Columna,Mezclas Del Valle,35,2026-11-17,7,150,428.0,10.1,22.6,L. Zapata
+CIL-1114,Vía Las Palmas,Losa,  Concretera Andina  ,21,04/03/2026,28,150,347.6,11.0,24.4,M. Cardona
+CIL-0866,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-04-16,7,150,377.2,13.4,23.4,L. Zapata
+CIL-0143,Hospital Itagüí,viga ,Premezclados Norte,4000 psi,2026-03-09,28,150,537.2,11.7,27.4,M. Cardona
+CIL-0268,Vía Las Palmas,Losa,Concretera Andina,28,2026-09-05,28,150,506.0,7.6,22.9,L. Zapata
+CIL-1070,Torre Laureles,Muro,Concretera Andina,28,2026-08-27,14,150,465.5,10.6,19.1,J. Restrepo
+CIL-0813,Puente La Iguana,Zapata,Premezclados Norte,21,2026-02-11,28,100,195.8,11.2,24.0,L. Zapata
+CIL-0282,Puente La Iguana,Muro,Concretera Andina,28,2026-10-20,28,150,523.5,12.9,15.2,M. Cardona
+CIL-0165,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-09-26,28,100,214.8,13.7,23.7,M. Cardona
+CIL-0481,Hospital Itagüí,Losa,Premezclados Norte,21,2026-07-08,28,150,410.1,9.8,18.4,M. Cardona
+CIL-0204,Torre Laureles,Losa,Concretera Andina,28 MPa,2026-04-18,14,150,423.8,12.7,21.1,M. Cardona
+CIL-0585,Puente La Iguana,Losa,Concretera Andina,28,22/09/2026,28,100,207.6,"12,6",25.1,L. Zapata
+CIL-0409,Torre Laureles,Columna,Premezclados Norte,28,2026-09-21,28,100,258.9,9.6,22.0,J. Restrepo
+CIL-0807,Torre Laureles,Losa,premezclados norte ,21 MPa,17/02/2026,14,150,379.9,8.0,23.2,A. Gomez
+CIL-0241,Hospital Itagüí,Viga,PREMEZCLADOS NORTE,28,2026-02-24,7,150,"348,4",13.1,22.7,J. Restrepo
+CIL-0107,colegio bello oriente ,Viga,Mezclas Del Valle,28 MPa,27/07/2026,28,100,"180,4",17.2,22.4,J. Restrepo
+CIL-0588,Colegio Bello Oriente,Viga, Mezclas Del Valle,28,2026-02-14,28,150,536.5,19.1,19.7,J. Restrepo
+CIL-0430,Vía Las Palmas,Losa,Concretera Andina,28,26/10/2026,7,10,180.1,6.4,21.4,M. Cardona
+CIL-0331,Hospital Itagüí,Viga,Mezclas Del Valle,28 MPa,2026-08-03,7,150,"286,1",9.6,29.6,J. Restrepo
+CIL-0593,Torre Laureles,Viga,Premezclados Norte,28,08/05/2026,14,150,sin dato,8.2,22.3,A. Gomez
+CIL-0348,Torre Laureles,Viga,  Concretera Andina  ,28,2026-02-28,14,150,504.9,13.5,21.9,J. Restrepo
+CIL-0338,colegio bello oriente ,Viga,Concretera Andina,28,23/03/2026,7,150,295.1,18.0,18.9,M. Cardona
+CIL-0996,Puente La Iguana,Columna, Concretera Andina,35,2026-03-31,7,150,366.1,11.9,25.0,M. Cardona
+CIL-0202,Hospital Itagüí, Losa,Mezclas Del Valle,28,2026-07-09,28,150,519.2,11.2,20.6,A. Gomez
+CIL-0543,Vía Las Palmas,Losa,Concretera Andina,21,2026-02-10,28,150,"379,6",10.4,20.6,L. Zapata
+CIL-0889,Vía Las Palmas,Viga,Concretera Andina,28,24/08/2026,7,150,410.6,11.9,24.6,M. Cardona
+CIL-0622,Torre Laureles,Muro,Premezclados Norte,21 MPa,2026-11-21,28,150,418.2,8.5,23.3,J. Restrepo
+CIL-0882,Torre Laureles,  Columna  ,Premezclados Norte,35,2026-04-02,28,150,662.8,8.4,27.3,M. Cardona
+CIL-0437,Torre Laureles,Columna,Concretera Andina,5000 psi,2026-06-08,7,150,372.2,11.1,19.6,L. Zapata
+CIL-0186,Torre Laureles,viga ,Concretera Andina,28,2026-09-11,7,150,"353,5",13.2,27.4,M. Cardona
+CIL-0571,Hospital Itagüí,Viga,Premezclados Norte,28,2026-03-24,28,150,"539,9",12.2,25.9,A. Gomez
+CIL-1005,Hospital Itagüí,Losa,Mezclas Del Valle,3000 psi,18/03/2026,28,150,392.8,11.6,20.3,M. Cardona
+CIL-0728,Torre Laureles,Viga,Premezclados Norte,28,21/05/2026,14,100,208.2,10.7,21.8,L. Zapata
+CIL-0272,Torre Laureles,Losa,Concretera Andina,28,2026-10-22,28,150,540.5,9.5,21.6,J. Restrepo
+CIL-0495,Puente La Iguana, Zapata,Premezclados Norte,21,10/04/2026,28,100,170.7,14.1,25.8,J. Restrepo
+CIL-0746,Vía Las Palmas,Muro,Mezclas Del Valle,28,05/10/2026,28,150,449.5,13.6,18.4,A. Gomez
+CIL-0188,Vía Las Palmas,Columna,MEZCLAS DEL VALLE,28,2026-09-22,2,150,"505,4",9.8,29.4,L. Zapata
+CIL-0004,Puente La Iguana,Viga,premezclados norte ,28,2026-07-17,14,100,204.6,"7,1",16.4,L. Zapata
+CIL-1123,Hospital Itagüí,Columna,Mezclas Del Valle,35,23/04/2026,28,150,739.5,4.8,19.2,J. Restrepo
+CIL-0878,Torre Laureles,Viga,Concretera Andina,28,2026-09-08,28,150,545.8,"8,6",21.9,L. Zapata
+CIL-0578,Hospital Itagüí,Zapata,PREMEZCLADOS NORTE,21 MPa,2026-03-07,28,100,203.4,9.9,17.8,M. Cardona
+CIL-0091,Puente La Iguana,Muro,Concretera Andina,28,28/04/2026,28,150,,11.0,24.9,M. Cardona
+CIL-0873,Torre Laureles,Losa,Concretera Andina,28 MPa,2026-06-17,7,150,330.4,11.6,17.5,J. Restrepo
+CIL-1041,Hospital Itagüí,Muro,Mezclas Del Valle,21,30/03/2026,28,150,409.8,11.2,19.7,A. Gomez
+CIL-0415,Colegio Bello Oriente,Zapata,mezclas del valle ,21,2026-09-17,14,100,114.4,"18,9",25.2,J. Restrepo
+CIL-0629,Puente La Iguana,Columna,Concretera Andina,28,2026-08-18,28,150,600.2,"13,0",28.0,L. Zapata
+CIL-0151,Torre Laureles,Viga,Premezclados Norte,28,2026-11-12,7,150,"377,3",9.7,26.4,M. Cardona
+CIL-0301,Torre Laureles,Columna,Concretera Andina,28,2026-02-25,14,150,503.4,10.7,24.8,J. Restrepo
+CIL-0510,Torre Laureles,Viga,Premezclados Norte,28,2026-08-21,28,150,588.8,10.0,28.0,A. Gomez
+CIL-0568,Vía Las Palmas,Losa,Concretera Andina,21,2026-09-29,28,100,205.5,8.3,23.6,M. Cardona
+CIL-0821,Vía Las Palmas,Muro,Mezclas Del Valle,28,05/02/2026,14,150,,9.3,21.3,M. Cardona
+CIL-0763,Vía Las Palmas,Viga,Concretera Andina,28,2026-10-20,28,150,571.1,11.9,29.8,J. Restrepo
+CIL-0928,Hospital Itagüí,Zapata,Mezclas Del Valle,21,06/06/2026,28,150,422.1,9.1,20.5,L. Zapata
+CIL-0524,Vía Las Palmas,viga ,Concretera Andina,28,11/05/2026,28,150,-,12.9,23.9,M. Cardona
+CIL-0021,Colegio Bello Oriente,Muro,Mezclas Del Valle,3000 psi,06/11/2026,14,150,268.9,14.7,17.2,M. Cardona
+CIL-0812,Puente La Iguana,Zapata,Concretera Andina,21,03/03/2026,14,150,442.4,,18.5,M. Cardona
+CIL-0616,Puente La Iguana,Losa,Premezclados Norte,28,2026-02-10,28,150,534.5,8.7,17.1,L. Zapata
+CIL-1103,Puente La Iguana,Zapata,Premezclados Norte,21 MPa,2026-06-13,28,150,396.5,-1.0,17.4,A. Gomez
+CIL-1077,Vía Las Palmas,Muro,Mezclas Del Valle,21,2026-11-04,28,150,361.9,8.9,23.6,L. Zapata
+CIL-0802,Puente La Iguana,Muro,Premezclados Norte,21,2026-11-05,28,100,208.9,4.8,21.3,M. Cardona
+CIL-0473,Torre Laureles,Losa,Concretera Andina,3000 psi,2026-05-02,28,150,389.6,6.1,22.3,M. Cardona
+CIL-0560,Hospital Itagüí,Viga,  Premezclados Norte  ,28,2026-06-15,28,150,529.9,13.8,24.2,M. Cardona
+CIL-0658,Colegio Bello Oriente,Zapata,Mezclas Del Valle,3000 psi,2026-05-22,14,100,165.3,16.8,23.2,A. Gomez
+CIL-1151,Torre Laureles,Losa,concretera andina ,28,2026-06-26,14,150,422.2,9.5,19.2,A. Gomez
+CIL-0328,Colegio Bello Oriente,Losa,Concretera Andina,28,26/11/2026,28,100,189.7,19.5,21.6,A. Gomez
+CIL-0548,Torre Laureles,Columna,Concretera Andina,28 MPa,15/09/2026,28,100,228.7,11.9,24.1,M. Cardona
+CIL-0020,VÍA LAS PALMAS,Losa,Mezclas Del Valle,28,2026-07-31,7,150,"351,6","10,8",21.7,L. Zapata
+CIL-0650,Vía Las Palmas,ZAPATA,Concretera Andina,21,2026-10-24,28,150,507.2,10.2,24.7,M. Cardona
+CIL-0704,Torre Laureles,Viga,Concretera Andina,28,2026-02-21,28,150,"556,3",12.2,20.5,J. Restrepo
+CIL-0953,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-04-21,28,150,493.8,"10,8",22.3,A. Gomez
+CIL-0492,Vía Las Palmas,Zapata,Mezclas Del Valle,3000 psi,2026-10-09,28,150,"3510,0",9.6,19.4,L. Zapata
+CIL-0325,Hospital Itagüí,Viga,MEZCLAS DEL VALLE,28,2026-05-26,28,150,"465,7",12.6,999.0,J. Restrepo
+CIL-0182,Puente La Iguana,Viga,Concretera Andina,28,2026-10-07,14,150,"515,9",8.6,20.5,A. Gomez
+CIL-0043,Puente La Iguana, Columna,Premezclados Norte,35,18/07/2026,28,100,316.8,"9,5",17.6,M. Cardona
+CIL-0723,Vía Las Palmas,Zapata,Mezclas Del Valle,21,2026-05-16,28,150,383.4,8.0,23.9,L. Zapata
+CIL-0803,Colegio Bello Oriente,Columna, Concretera Andina,28,2026-02-02,28,150,554.2,18.5,23.9,A. Gomez
+CIL-0849,Puente La Iguana,Losa,Concretera Andina,21,2026-03-11,7,100,99.3,12.7,15.2,M. Cardona
+CIL-0842,Hospital Itagüí,Columna,Premezclados Norte,28,2026-08-04,28,150,600.7,6.9,23.6,L. Zapata
+CIL-1198,  Puente La Iguana  ,Columna,Premezclados Norte,28 MPa,2026-11-21,2,100,267.5,12.1,999.0,M. Cardona
+CIL-0791,Puente La Iguana,Losa,PREMEZCLADOS NORTE,3000 psi,2026-04-25,28,150,410.6,9.6,24.2,M. Cardona
+CIL-1051,Vía Las Palmas,Muro,Mezclas Del Valle,21,2026-03-19,28,150,"386,6",14.6,21.0,A. Gomez
+CIL-0261,Hospital Itagüí,Losa,Premezclados Norte,21,2026-05-02,28,150,"425,1",9.3,20.3,L. Zapata
+CIL-0926,Colegio Bello Oriente,losa ,Mezclas Del Valle,21,10/07/2026,7,100,112.4,17.1,23.3,L. Zapata
+CIL-0921,Puente La Iguana,Losa,premezclados norte ,28,2026-08-11,14,100,205.7,15.5,24.7,A. Gomez
+CIL-0561,Hospital Itagüí,Zapata, Premezclados Norte,21,2026-11-19,28,150,"406,2",11.5,23.0,M. Cardona
+CIL-0643,Hospital Itagüí,Losa,Mezclas Del Valle,28,22/07/2026,7,100,171.8,10.7,21.7,L. Zapata
+CIL-0853,Hospital Itagüí,Losa,Mezclas Del Valle,3000 psi,2026-07-02,28,150,384.7,8.8,21.0,A. Gomez
+CIL-0864,COLEGIO BELLO ORIENTE,Losa,  Concretera Andina  ,28,2026-07-15,28,100,238.7,-1.0,20.2,M. Cardona
+CIL-0493,Hospital Itagüí,Losa,Mezclas Del Valle,21 MPa,01/09/2026,14,150,308.9,9.0,19.0,L. Zapata
+CIL-0053,Torre Laureles,Columna,Concretera Andina,28,2026-06-11,14,150,"356,6",10.0,22.4,J. Restrepo
+CIL-1199,Vía Las Palmas,Losa,CONCRETERA ANDINA,21,28/07/2026,7,150,-,12.4,23.9,L. Zapata
+CIL-1162,Vía Las Palmas,Losa,Concretera Andina,21,14/09/2026,7,100,110.3,12.5,29.9,A. Gomez
+CIL-1046,torre laureles ,Losa,Concretera Andina,21,2026-03-26,28,150,445.6,9.0,30.7,L. Zapata
+CIL-0468,Colegio Bello Oriente,  Viga  ,Mezclas Del Valle,28,2026-09-09,28,150,488.5,"15,6",16.9,L. Zapata
+CIL-1118,Vía Las Palmas,Viga,Mezclas Del Valle,28,15/10/2026,28,100,191.2,13.4,22.8,M. Cardona
+CIL-0058,Torre Laureles,Columna,Premezclados Norte,35,2026-10-14,14,150,641.6,7.2,21.2,M. Cardona
+CIL-0809,Vía Las Palmas,Columna,Concretera Andina,28 MPa,2026-11-16,7,150,359.1,8.3,26.5,A. Gomez
+CIL-0522,Hospital Itagüí,Viga,Premezclados Norte,28,17/09/2026,28,150,538.4,16.1,18.6,J. Restrepo
+CIL-0885,Hospital Itagüí,Zapata,Mezclas Del Valle,21,04/06/2026,28,100,169.6,10.9,24.1,A. Gomez
+CIL-0894,Hospital Itagüí,Viga,Premezclados Norte,28,2026-10-19,28,100,271.4,11.4,22.8,J. Restrepo
+CIL-0508,Colegio Bello Oriente,COLUMNA,Mezclas Del Valle,28,25/06/2026,28,150,"546,9","17,3",999.0,M. Cardona
+CIL-1173,Vía Las Palmas,Muro,Concretera Andina,21,09/07/2026,14,100,182.2,"11,1",24.0,J. Restrepo
+CIL-0557,Torre Laureles,Losa,Premezclados Norte,28,2026-02-25,14,150,480.6,12.7,19.0,M. Cardona
+CIL-0376,Vía Las Palmas,Columna, Concretera Andina,5000 psi,28/08/2026,14,150,626.1,9.6,23.8,A. Gomez
+CIL-0014,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-04-07,7,150,198.0,20.2,20.9,L. Zapata
+CIL-0694,Puente La Iguana,Zapata,Concretera Andina,21,2026-07-29,7,100,138.3,8.8,15.1,A. Gomez
+CIL-0446,Vía Las Palmas,Muro,Concretera Andina,28 MPa,2026-02-17,28,150,511.1,"10,7",25.6,J. Restrepo
+CIL-0957,Puente La Iguana,Viga,Concretera Andina,4000 psi,2026-02-05,28,150,566.3,10.7,26.6,M. Cardona
+CIL-0156,Torre Laureles,Losa,Premezclados Norte,28,2026-10-05,28,100,227.8,"11,6",24.8,A. Gomez
+CIL-0346,Puente La Iguana,zapata ,Premezclados Norte,21,16/09/2026,14,150,370.6,12.4,22.7,M. Cardona
+CIL-0226,Colegio Bello Oriente,Muro,  Mezclas Del Valle  ,28 MPa,2026-11-07,28,150,320.5,20.0,26.1,M. Cardona
+CIL-1135,Colegio Bello Oriente,Columna,Concretera Andina,5000 psi,2026-11-13,28,150,719.2,17.3,sin dato,L. Zapata
+CIL-0433,Colegio Bello Oriente,Columna,Concretera Andina,28,2026-06-15,14,150,564.2,"12,8",20.9,M. Cardona
+CIL-0110,Vía Las Palmas,Muro,Mezclas Del Valle,21,22/04/2026,28,150,"462,1",8.7,21.1,L. Zapata
+CIL-0637,Colegio Bello Oriente,Viga,Concretera Andina,4000 psi,2026-06-25,14,150,"433,6",16.4,24.9,M. Cardona
+CIL-1056,Puente La Iguana,Columna,Concretera Andina,5000 psi,21/09/2026,28,150,539.0,10.1,17.4,M. Cardona
+CIL-1081,Puente La Iguana,Columna,Premezclados Norte,35,28/11/2026,28,150,668.4,8.2,23.6,A. Gomez
+CIL-0281,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-05-20,14,150,486.1,6.0,26.2,J. Restrepo
+CIL-0059,Hospital Itagüí,Zapata,  Mezclas Del Valle  ,21,07/03/2026,7,150,299.0,N/A,19.9,L. Zapata
+CIL-0191,Torre Laureles,Losa,Premezclados Norte,21,23/05/2026,28,150,424.0,9.6,-,J. Restrepo
+CIL-0296,Hospital Itagüí,Columna,Mezclas Del Valle,5000 psi,12/05/2026,28,150,664.1,8.6,28.8,M. Cardona
+CIL-1186,Puente La Iguana,Viga,Concretera Andina,28,2026-02-13,28,15,655.1,11.0,21.1,L. Zapata
+CIL-0590,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-09-04,14,150,402.0,8.5,23.2,A. Gomez
+CIL-0674,Colegio Bello Oriente,Columna,Concretera Andina,35,02/10/2026,28,150,549.6,17.0,19.7,J. Restrepo
+CIL-1019,Torre Laureles,Losa,Concretera Andina,28,2026-08-03,14,100,185.5,12.3,21.4,A. Gomez
+CIL-0972,Hospital Itagüí,Viga,Premezclados Norte,28,2026-07-22,28,150,523.1,12.8,22.2,J. Restrepo
+CIL-0292,Torre Laureles,Columna, Concretera Andina,4000 psi,04/06/2026,7,150,334.4,"11,3",17.0,L. Zapata
+CIL-0357,Torre Laureles,Zapata,Premezclados Norte,21,2026-05-05,28,150,397.8,9.0,28.5,L. Zapata
+CIL-0104,Puente La Iguana,Columna,Concretera Andina,28,2026-09-02,7,100,"201,6",6.5,27.1,A. Gomez
+CIL-0547,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-04-15,14,150,"490,4",12.0,15.4,M. Cardona
+CIL-0078,Colegio Bello Oriente,Muro,Mezclas Del Valle,28,2026-04-18,28,100,"259,0",8.7,22.6,M. Cardona
+CIL-0786,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,18/03/2026,280,100,166.3,16.9,23.2,J. Restrepo
+CIL-0826,Hospital Itagüí,Zapata,Premezclados Norte,21,30/04/2026,7,150,"300,7",13.5,17.8,L. Zapata
+CIL-1110,Torre Laureles,Muro,Premezclados Norte,21,19/02/2026,14,150,"383,0",,22.4,J. Restrepo
+CIL-0818,Colegio Bello Oriente,Columna,Concretera Andina,28,21/09/2026,14,150,449.6,14.2,18.2,A. Gomez
+CIL-1104,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,2026-02-09,7,100,130.7,13.9,24.6,A. Gomez
+CIL-0748,Puente La Iguana,Losa,Premezclados Norte,28,2026-06-24,28,150,521.6,9.8,25.4,J. Restrepo
+CIL-0045,Colegio Bello Oriente,Losa,Mezclas Del Valle,21,2026-02-07,7,150,"228,3","20,2",27.2,L. Zapata
+CIL-1012,Hospital Itagüí,Muro,Premezclados Norte,28,21/04/2026,28,100,258.9,6.2,16.9,M. Cardona
+CIL-1190,Vía Las Palmas,Viga,Mezclas Del Valle,4000 psi,30/04/2026,14,150,485.6,15.4,26.1,J. Restrepo
+CIL-0050,Torre Laureles,Zapata,Premezclados Norte,21,06/07/2026,14,100,"160,5",11.2,15.8,M. Cardona
+CIL-0116, Hospital Itagüí,Losa,Premezclados Norte,21,17/08/2026,7,150,"270,0",9.8,19.5,M. Cardona
+CIL-0765,Vía Las Palmas,Zapata,Concretera Andina,21,29/06/2026,28,150,403.5,11.3,19.5,J. Restrepo
+CIL-0946,PUENTE LA IGUANA,Columna,Concretera Andina,35 MPa,2026-10-07,28,150,800.1,11.3,29.9,A. Gomez
+CIL-0077,VÍA LAS PALMAS,Losa,Mezclas Del Valle,21,2026-06-20,28,150,393.7,9.8,25.9,M. Cardona
+CIL-0639,Puente La Iguana,Losa,Concretera Andina,28,2026-10-12,7,100,151.5,7.4,24.4,L. Zapata
+CIL-0520,Puente La Iguana,Viga,Concretera Andina,4000 psi,2026-08-24,28,150,694.4,"9,4",25.0,L. Zapata
+CIL-1096,Torre Laureles,Viga,Premezclados Norte,28,21/08/2026,28,150,519.2,-,23.9,A. Gomez
+CIL-0456,Puente La Iguana,Losa,Concretera Andina,28,2026-06-18,28,150,522.7,13.3,23.8,A. Gomez
+CIL-0334,Hospital Itagüí,COLUMNA,Premezclados Norte,35,2026-05-18,28,150,650.0,13.2,20.4,J. Restrepo
+CIL-0837,Puente La Iguana,Viga,Concretera Andina,28,2026-07-27,14,150,433.5,5.8,27.4,M. Cardona
+CIL-0880,Vía Las Palmas,Muro,  Concretera Andina  ,21,2026-07-08,28,150,364.5,14.3,26.5,J. Restrepo
+CIL-0627,Puente La Iguana,Losa,Concretera Andina,21 MPa,2026-05-26,14,15,380.4,8.1,20.6,M. Cardona
+CIL-0614,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-07-25,28,150,"460,6",10.0,26.0,A. Gomez
+CIL-0372,Hospital Itagüí,Columna,Premezclados Norte,28 MPa,2026-06-09,28,150,574.4,10.9,22.4,L. Zapata
+CIL-0633,Puente La Iguana,Viga,Premezclados Norte,28,28/04/2026,28,150,553.9,10.8,20.6,L. Zapata
+CIL-0908,vía las palmas ,Losa,Mezclas Del Valle,21,2026-09-23,7,150,220.0,-,29.4,M. Cardona
+CIL-0136,Vía Las Palmas,Zapata,Concretera Andina,21,2026-05-23,7,150,273.1,9.7,23.4,L. Zapata
+CIL-1052,Puente La Iguana,COLUMNA,Premezclados Norte,28,31/03/2026,28,150,529.3,12.5,25.1,M. Cardona
+CIL-0275,Puente La Iguana,Losa,Concretera Andina,21,14/07/2026,28,15,485.0,12.0,25.0,J. Restrepo
+CIL-0720,Vía Las Palmas,Columna,CONCRETERA ANDINA,28,2026-03-13,28,100,186.3,sin dato,999.0,J. Restrepo
+CIL-0554,Vía Las Palmas,Columna,Concretera Andina,4000 psi,22/10/2026,28,150,633.5,10.5,27.2,M. Cardona
+CIL-0796,Hospital Itagüí,Viga,Mezclas Del Valle,4000 psi,2026-08-13,28,100,219.7,6.9,16.3,J. Restrepo
+CIL-0951,Torre Laureles,Columna,CONCRETERA ANDINA,28,2026-02-19,14,100,237.7,13.4,24.7,M. Cardona
+CIL-0001,Colegio Bello Oriente,Viga, Concretera Andina,28,2026-11-20,14,150,519.7,"13,4",26.1,J. Restrepo
+CIL-1015,Puente La Iguana,Losa,Concretera Andina,21 MPa,2026-02-07,7,100,"122,6",4.0,23.4,J. Restrepo
+CIL-0278,Torre Laureles,Muro,Premezclados Norte,28,28/02/2026,28,150,546.6,13.3,23.2,A. Gomez
+CIL-0074,Colegio Bello Oriente,Losa,  Concretera Andina  ,3000 psi,2026-08-17,28,100,170.2,16.4,24.4,J. Restrepo
+CIL-0351,Colegio Bello Oriente,Losa,Concretera Andina,21,2026-10-29,7,100,126.6,12.2,20.7,A. Gomez
+CIL-0664,Colegio Bello Oriente,Muro,Concretera Andina,28,21/09/2026,28,150,513.0,16.2,22.0,A. Gomez
+CIL-0363,Colegio Bello Oriente,Columna,Concretera Andina,35,2026-09-09,28,100,391.0,16.0,25.3,L. Zapata
+CIL-0592,  Torre Laureles  ,Viga, Concretera Andina,28,18/02/2026,28,150,541.0,8.2,20.3,J. Restrepo
+CIL-0966,Colegio Bello Oriente,Muro,Mezclas Del Valle,28,2026-03-07,28,100,256.0,8.3,14.6,J. Restrepo
+CIL-0602,Torre Laureles,Zapata,Concretera Andina,21,2026-11-24,28,150,"445,5",9.4,999.0,J. Restrepo
+CIL-0092,Hospital Itagüí,Losa, Mezclas Del Valle,28,2026-06-30,28,150,554.5,"7,8",13.4,A. Gomez
+CIL-1116,Hospital Itagüí,Columna,Premezclados Norte,28,19/05/2026,7,150,0.0,10.5,15.2,L. Zapata
+CIL-0509, Hospital Itagüí,Zapata,Mezclas Del Valle,21,06/07/2026,28,150,"381,7",11.1,27.5,M. Cardona
+CIL-1047,Puente La Iguana,Losa,Concretera Andina,21,13/02/2026,280,150,"525,9",7.7,25.9,M. Cardona
+CIL-0961,Vía Las Palmas,Muro,Mezclas Del Valle,28,2026-04-21,28,150,560.9,"10,5",19.3,J. Restrepo
+CIL-1127,  Torre Laureles  ,Zapata,Premezclados Norte,21,2026-03-28,7,150,"260,4",11.2,24.1,M. Cardona
+CIL-0695,Torre Laureles,Columna,Premezclados Norte,35,2026-02-06,28,150,652.7,13.5,21.5,M. Cardona
+CIL-0098,Colegio Bello Oriente,Zapata,Mezclas Del Valle,3000 psi,2026-02-05,28,150,"369,5",17.0,22.8,A. Gomez
+CIL-0905,Torre Laureles,Losa,Concretera Andina,28,22/10/2026,28,150,"443,1",11.3,27.0,L. Zapata
+CIL-0464,Puente La Iguana,Columna,Premezclados Norte,35,2026-08-01,28,10,3116.0,11.3,21.9,M. Cardona
+CIL-0774,Puente La Iguana,Zapata,Premezclados Norte,21,2026-10-20,28,150,407.3,10.9,25.3,M. Cardona
+CIL-0870,Hospital Itagüí,Columna,Premezclados Norte,4000 psi,2026-11-21,28,150,573.6,99.0,18.8,L. Zapata
+CIL-0477,hospital itagüí , Viga,Mezclas Del Valle,28,07/10/2026,28,100,224.6,14.3,26.9,J. Restrepo
+CIL-0636,Hospital Itagüí,Columna,  Mezclas Del Valle  ,35,2026-10-27,28,100,"300,0","10,9",24.7,J. Restrepo
+CIL-1129,Puente La Iguana,Muro,Premezclados Norte,21,24/06/2026,28,150,437.5,"12,0",20.6,L. Zapata
+CIL-0539,Puente La Iguana,Viga,Concretera Andina,28,2026-08-01,28,100,"266,7",7.2,21.2,A. Gomez
+CIL-0690,  Vía Las Palmas  ,Losa,Concretera Andina,28 MPa,2026-05-20,28,150,557.8,8.6,25.4,M. Cardona
+CIL-0678,Vía Las Palmas,Zapata,Mezclas Del Valle,21,2026-08-24,7,100,122.2,6.5,21.1,M. Cardona
+CIL-0307,Torre Laureles,Muro,Concretera Andina,21,2026-02-10,14,150,336.5,13.5,22.5,L. Zapata
+CIL-0003,Puente La Iguana,Losa,Concretera Andina,28,26/02/2026,28,150,587.6,10.9,25.4,L. Zapata
+CIL-0216,Puente La Iguana,  Muro  ,Concretera Andina,28,2026-08-07,7,150,436.0,10.8,18.7,J. Restrepo
+CIL-1140,Torre Laureles,Viga,Premezclados Norte,28,29/09/2026,7,150,353.6,-1.0,21.6,J. Restrepo
+CIL-0646,Torre Laureles,Columna,Premezclados Norte,4000 psi,30/05/2026,28,150,612.1,10.2,18.8,A. Gomez
+CIL-0696,Torre Laureles,Losa,  Premezclados Norte  ,21,2026-11-19,7,150,309.3,10.4,19.2,J. Restrepo
+CIL-0126,Torre Laureles,Losa,Premezclados Norte,28,29/10/2026,28,100,260.7,8.5,27.7,M. Cardona
+CIL-0795,Torre Laureles,Viga,Concretera Andina,28,2026-06-20,28,150,481.1,"7,5",27.8,A. Gomez
+CIL-1072,Torre Laureles,Viga,Concretera Andina,28,2026-06-11,28,150,518.5,12.1,26.1,J. Restrepo
+CIL-1090,Puente La Iguana,Muro,Concretera Andina,28,09/10/2026,28,150,478.7,,21.7,L. Zapata
+CIL-0360,Hospital Itagüí,Viga, Premezclados Norte,28,14/11/2026,28,150,588.5,7.0,20.3,L. Zapata
+CIL-1092,Vía Las Palmas,Viga,Concretera Andina,28,26/02/2026,14,150,453.0,"12,2",19.7,J. Restrepo
+CIL-0306,Vía Las Palmas,Columna,Mezclas Del Valle,28,2026-10-15,7,150,320.3,11.7,999.0,L. Zapata
+CIL-0989,Colegio Bello Oriente,MURO,Mezclas Del Valle,21,2026-03-09,28,150,"371,3",,24.8,J. Restrepo
+CIL-0553,Hospital Itagüí, Zapata, Premezclados Norte,21,11/09/2026,28,150,407.3,13.8,25.9,L. Zapata
+CIL-0119,Hospital Itagüí,Losa,Premezclados Norte,28,2026-10-08,28,100,225.3,12.0,22.6,M. Cardona
+CIL-0671,Hospital Itagüí,Columna,Mezclas Del Valle,28 MPa,03/11/2026,28,100,221.2,8.2,20.8,A. Gomez
+CIL-0558,Torre Laureles,Columna,Premezclados Norte,28,2026-04-07,28,100,252.2,8.7,19.3,J. Restrepo
+CIL-0375,Puente La Iguana,Losa,Concretera Andina,21 MPa,2026-07-07,14,150,517.7,7.1,27.4,M. Cardona
+CIL-0243,Puente La Iguana,Viga,Concretera Andina,28,10/07/2026,28,150,466.6,16.2,27.3,A. Gomez
+CIL-0295,Hospital Itagüí,Muro,Premezclados Norte,21,2026-09-11,14,150,305.3,8.1,21.2,L. Zapata
+CIL-0872,Hospital Itagüí,Muro,Premezclados Norte,28,25/03/2026,14,150,"402,0",10.8,21.2,J. Restrepo
+CIL-1128,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-04-25,14,150,456.2,17.9,18.6,A. Gomez
+CIL-0054,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,20/03/2026,28,150,419.3,10.8,17.9,A. Gomez
+CIL-1044,Hospital Itagüí,Columna,Mezclas Del Valle,35,20/08/2026,14,100,233.3,6.1,19.1,M. Cardona
+CIL-0830,Torre Laureles,Zapata,Premezclados Norte,21,26/09/2026,28,150,"410,3",11.5,21.6,M. Cardona
+CIL-0951,Torre Laureles,Columna,CONCRETERA ANDINA,28,2026-02-19,14,100,237.7,13.4,24.7,M. Cardona
+CIL-0387,Hospital Itagüí,Columna,Premezclados Norte,35,20/04/2026,28,100,314.5,12.8,18.6,A. Gomez
+CIL-0644,Colegio Bello Oriente, Losa,Mezclas Del Valle,21,2026-07-25,28,150,323.1,"19,5",25.1,L. Zapata
+CIL-0569,Hospital Itagüí,Viga,Premezclados Norte,28,10/04/2026,28,150,586.5,11.4,25.9,A. Gomez
+CIL-0086,Torre Laureles,Zapata,Concretera Andina,21,2026-03-17,28,150,421.6,9.0,22.0,A. Gomez
+CIL-0096,Hospital Itagüí,Muro,Premezclados Norte,4000 psi,2026-04-06,28,100,258.8,11.4,28.7,L. Zapata
+CIL-1194,Torre Laureles,Columna,Concretera Andina,35 MPa,17/06/2026,28,100,302.6,"9,6",21.4,J. Restrepo
+CIL-0026,Colegio Bello Oriente,Viga,Mezclas Del Valle,28 MPa,13/10/2026,14,100,168.3,"15,6",20.6,M. Cardona
+CIL-0917,Colegio Bello Oriente,Losa,Mezclas Del Valle,21,30/06/2026,28,150,375.6,15.1,22.5,J. Restrepo
+CIL-0999,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-10-02,28,150,"593,0",sin dato,26.1,L. Zapata
+CIL-0511,Vía Las Palmas,Muro,Mezclas Del Valle,21,11/11/2026,28,150,361.2,10.9,24.5,J. Restrepo
+CIL-1054,Hospital Itagüí,Losa,Mezclas Del Valle,28,2026-05-04,7,100,185.5,sin dato,27.1,A. Gomez
+CIL-0997,Vía Las Palmas,Losa,Concretera Andina,3000 psi,2026-03-21,28,15,371.2,10.3,30.7,A. Gomez
+CIL-1126,  Colegio Bello Oriente  ,Columna,Concretera Andina,35,2026-02-24,28,150,790.7,15.1,24.2,L. Zapata
+CIL-0166,Vía Las Palmas,Muro,Concretera Andina,28,06/05/2026,7,150,"439,9",10.8,27.2,A. Gomez
+CIL-0794,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-11-03,28,150,562.9,11.1,24.2,M. Cardona
+CIL-0738,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-11-11,7,100,156.4,14.4,26.3,L. Zapata
+CIL-0161,Puente La Iguana,Viga,Concretera Andina,28,2026-09-18,28,150,556.1,13.2,24.1,J. Restrepo
+CIL-0015,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-06-23,28,150,517.4,13.8,20.8,J. Restrepo
+CIL-1137,Puente La Iguana,Viga,Concretera Andina,28,09/02/2026,28,150,599.9,9.3,19.8,J. Restrepo
+CIL-0589,Colegio Bello Oriente,Columna,Concretera Andina,28,2026-09-22,28,150,517.1,9.9,22.4,L. Zapata
+CIL-0100,Colegio Bello Oriente,Columna,Concretera Andina,28,2026-02-25,14,150,383.8,"14,7",15.6,J. Restrepo
+CIL-0744,Puente La Iguana,Zapata,Premezclados Norte,3000 psi,15/05/2026,7,150,253.0,9.5,20.0,L. Zapata
+CIL-0731,Hospital Itagüí,Losa,  Premezclados Norte  ,4000 psi,06/05/2026,28,100,213.8,7.1,23.4,A. Gomez
+CIL-0634,Puente La Iguana,  Losa  ,Concretera Andina,28,2026-10-31,28,150,528.3,10.3,23.3,M. Cardona
+CIL-0881,Torre Laureles,Losa,Concretera Andina,21,2026-04-17,14,150,"397,7",12.6,19.7,L. Zapata
+CIL-0653,Puente La Iguana,Viga,Premezclados Norte,28,2026-09-08,7,150,403.7,10.5,22.7,A. Gomez
+CIL-0163,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-08-11,28,100,208.3,10.5,26.6,J. Restrepo
+CIL-0914,Vía Las Palmas,Losa,Concretera Andina,21,22/08/2026,28,100,"193,8",11.1,21.8,A. Gomez
+CIL-0265,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,2026-11-26,28,150,297.3,17.5,18.7,M. Cardona
+CIL-0843,Colegio Bello Oriente,Viga,Concretera Andina,28 MPa,25/07/2026,28,10,"218,7",13.4,26.5,M. Cardona
+CIL-0067,Torre Laureles,  Columna  ,Concretera Andina,28,14/07/2026,28,15,574.3,9.9,17.3,J. Restrepo
+CIL-0969,Torre Laureles,Zapata,Concretera Andina,21,2026-04-23,28,150,306.3,15.4,19.8,M. Cardona
+CIL-0084,Torre Laureles,Columna,Concretera Andina,28,30/03/2026,28,100,211.0,"12,2",22.3,M. Cardona
+CIL-0076,Vía Las Palmas,Columna,mezclas del valle ,28,2026-04-09,28,150,529.4,,27.5,J. Restrepo
+CIL-0174,Colegio Bello Oriente,Muro,Concretera Andina,21,2026-10-13,28,150,"4996,0",14.1,21.2,L. Zapata
+CIL-0465,Puente La Iguana,Columna,Premezclados Norte,35,09/10/2026,28,100,"298,1",9.2,16.6,M. Cardona
+CIL-0318,Hospital Itagüí,Viga,Mezclas Del Valle,28,26/09/2026,28,150,535.2,9.4,23.7,M. Cardona
+CIL-0339,Puente La Iguana,Zapata, Premezclados Norte,21,04/09/2026,7,150,"260,4",14.6,20.8,A. Gomez
+CIL-0193,Puente La Iguana,Columna,Premezclados Norte,28,2026-05-28,7,150,-,15.7,20.4,A. Gomez
+CIL-0877,Puente La Iguana,Columna,Concretera Andina,35,2026-09-04,7,150,490.7,7.9,19.1,J. Restrepo
+CIL-0270,COLEGIO BELLO ORIENTE,Columna,Mezclas Del Valle,28,2026-02-26,28,150,536.0,17.6,22.1,A. Gomez
+CIL-0079,  Torre Laureles  , Viga,Premezclados Norte,28,23/05/2026,28,150,526.5,10.0,17.8,M. Cardona
+CIL-1042,Puente La Iguana,Losa, Concretera Andina,21 MPa,2026-02-18,28,150,416.8,"11,0",24.8,M. Cardona
+CIL-0189,Puente La Iguana, Viga,Concretera Andina,28,2026-08-14,28,100,271.7,8.4,26.8,A. Gomez
+CIL-0269,Hospital Itagüí,Losa,Mezclas Del Valle,21,10/09/2026,7,150,277.0,10.3,30.8,J. Restrepo
+CIL-0647,HOSPITAL ITAGÜÍ,ZAPATA,Premezclados Norte,21,2026-06-20,28,150,447.3,12.5,26.2,A. Gomez
+CIL-0626,Hospital Itagüí,Viga,Premezclados Norte,28,2026-10-03,14,150,"504,3",9.5,15.9,A. Gomez
+CIL-0187,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,22/06/2026,14,150,430.1,19.0,20.4,J. Restrepo
+CIL-0302,Colegio Bello Oriente,Muro,  Concretera Andina  ,21,2026-10-31,14,150,440.1,"12,0",25.0,L. Zapata
+CIL-0659,Hospital Itagüí,Losa,Premezclados Norte,21,2026-07-07,7,100,"119,0","12,5",26.1,J. Restrepo
+CIL-1011,PUENTE LA IGUANA,Losa,Premezclados Norte,28,2026-08-05,28,150,589.2,8.0,999.0,L. Zapata
+CIL-0221,Torre Laureles,Muro,Premezclados Norte,28,27/10/2026,7,150,328.6,11.9,19.4,L. Zapata
+CIL-0876,Torre Laureles,Losa,Concretera Andina,21 MPa,2026-10-17,28,150,402.0,9.8,24.9,A. Gomez
+CIL-0410,Torre Laureles,Zapata,Premezclados Norte,21,2026-09-22,7,150,"282,0",12.8,24.4,A. Gomez
+CIL-0194,Vía Las Palmas,Zapata,Concretera Andina,21,07/11/2026,28,150,318.4,"7,9",15.2,A. Gomez
+CIL-0266,COLEGIO BELLO ORIENTE,Losa,Mezclas Del Valle,28,22/08/2026,28,15,412.4,19.6,21.1,M. Cardona
+CIL-0855,Puente La Iguana,  Losa  ,PREMEZCLADOS NORTE,28,2026-05-08,14,100,214.7,8.0,19.6,A. Gomez
+CIL-0977,Hospital Itagüí,Viga,Mezclas Del Valle,4000 psi,2026-10-22,14,150,457.9,10.1,24.4,L. Zapata
+CIL-0801,Colegio Bello Oriente, Zapata,Concretera Andina,21,2026-07-11,28,100,165.0,17.0,17.3,L. Zapata
+CIL-0526,Hospital Itagüí,Muro,  Mezclas Del Valle  ,28 MPa,2026-10-21,14,150,452.6,10.6,22.9,L. Zapata
+CIL-0816,Hospital Itagüí, Columna,Mezclas Del Valle,5000 psi,2026-04-24,14,150,600.5,12.7,19.9,L. Zapata
+CIL-0920,Hospital Itagüí,Columna,Mezclas Del Valle,28,29/10/2026,28,150,448.6,N/A,20.7,J. Restrepo
+CIL-0857,Hospital Itagüí,Zapata,Premezclados Norte,21 MPa,2026-08-17,28,100,177.5,11.7,17.1,M. Cardona
+CIL-1121,Colegio Bello Oriente,Columna,Mezclas Del Valle,35 MPa,24/07/2026,14,150,553.2,12.8,21.8,L. Zapata
+CIL-0496,Colegio Bello Oriente, Columna,Concretera Andina,28,19/09/2026,28,150,513.0,,15.0,M. Cardona
+CIL-0806,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-09-14,7,15,346.3,14.4,16.0,A. Gomez
+CIL-0820,Puente La Iguana,  Viga  ,Premezclados Norte,28,28/03/2026,7,100,180.6,sin dato,23.2,J. Restrepo
+CIL-0992,Puente La Iguana,Muro,Concretera Andina,28,2026-08-13,28,100,284.8,"11,0",23.1,L. Zapata
+CIL-0860,Vía Las Palmas,Columna,Mezclas Del Valle,35,2026-07-06,7,100,183.4,8.4,23.0,L. Zapata
+CIL-1171,Vía Las Palmas,Losa,Mezclas Del Valle,21,2026-08-24,14,15,357.3,11.6,22.6,J. Restrepo
+CIL-0062,Puente La Iguana,Losa,Concretera Andina,21,2026-11-03,7,100,93.2,14.2,21.1,L. Zapata
+CIL-0273,Vía Las Palmas,Columna,Mezclas Del Valle,28,19/02/2026,28,100,237.2,9.7,22.2,M. Cardona
+CIL-0597,Puente La Iguana,Muro,Premezclados Norte,28,2026-04-25,7,100,152.5,11.1,22.2,A. Gomez
+CIL-1176,Colegio Bello Oriente,Muro,Mezclas Del Valle,28,2026-10-24,28,15,455.2,"17,5",25.2,A. Gomez
+CIL-0689,Colegio Bello Oriente,Muro,Mezclas Del Valle,28,2026-04-29,28,10,"213,7",14.2,22.8,L. Zapata
+CIL-0804,Vía Las Palmas,Zapata,Concretera Andina,21,24/09/2026,7,150,212.3,"10,7",-,M. Cardona
+CIL-1196,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,2026-07-22,28,150,639.3,12.8,21.2,L. Zapata
+CIL-0470,Puente La Iguana,Muro,Concretera Andina,21,05/03/2026,7,15,199.0,12.7,23.7,J. Restrepo
+CIL-0733,Puente La Iguana,Viga,Premezclados Norte,28,2026-02-21,7,150,373.0,12.2,18.4,M. Cardona
+CIL-0424,Torre Laureles,Columna,Concretera Andina,28,2026-08-14,7,150,376.7,14.6,19.7,L. Zapata
+CIL-0087,Vía Las Palmas,Columna,Mezclas Del Valle,28,2026-05-22,7,100,0.0,8.4,24.7,J. Restrepo
+CIL-0725,Hospital Itagüí,Losa,Mezclas Del Valle,28,06/05/2026,28,150,480.7,10.1,28.5,A. Gomez
+CIL-0994,Hospital Itagüí,Columna,Mezclas Del Valle,35,2026-05-11,28,150,602.5,15.0,21.5,A. Gomez
+CIL-0907,Vía Las Palmas,Columna,Concretera Andina,35,2026-06-08,28,100,263.5,13.3,20.8,J. Restrepo
+CIL-0823,PUENTE LA IGUANA,Columna,Concretera Andina,5000 psi,2026-10-16,14,150,572.7,"9,4",20.7,M. Cardona
+CIL-0057,Colegio Bello Oriente,Losa,Concretera Andina,21,2026-03-07,28,100,185.6,12.9,19.7,J. Restrepo
+CIL-0883,Hospital Itagüí,Muro,Premezclados Norte,21 MPa,2026-02-18,14,15,"404,9",8.8,25.0,M. Cardona
+CIL-0544,Puente La Iguana,Viga,Premezclados Norte,28,2026-07-25,7,10,160.8,9.9,23.8,J. Restrepo
+CIL-0299,Torre Laureles,Losa,Premezclados Norte,28,2026-10-15,28,150,535.9,"6,8",17.5,A. Gomez
+CIL-0240,Puente La Iguana,Columna,Concretera Andina,28,13/03/2026,28,150,505.6,8.0,18.9,J. Restrepo
+CIL-0573,Torre Laureles,Losa,Concretera Andina,21,2026-10-15,28,150,445.1,10.6,23.1,J. Restrepo
+CIL-1187,Torre Laureles,Columna,Premezclados Norte,28 MPa,11/08/2026,14,15,476.3,7.4,20.6,L. Zapata
+CIL-0675,Puente La Iguana,Losa,Concretera Andina,28,2026-03-21,14,150,576.0,12.1,20.3,M. Cardona
+CIL-0963,  Vía Las Palmas  ,Muro,Mezclas Del Valle,3000 psi,30/09/2026,7,10,"104,4",9.3,23.7,L. Zapata
+CIL-0158,  Colegio Bello Oriente  ,Muro,Mezclas Del Valle,28,2026-03-09,28,150,"555,4",13.8,18.4,A. Gomez
+CIL-0527,Torre Laureles,Viga,Premezclados Norte,28,22/08/2026,28,150,"516,5",11.7,23.3,J. Restrepo
+CIL-1036,Vía Las Palmas,columna ,Concretera Andina,28,2026-02-12,28,150,721.7,9.5,22.7,L. Zapata
+CIL-0751,Vía Las Palmas,Columna,Concretera Andina,35,2026-05-14,28,10,"301,0",8.7,sin dato,J. Restrepo
+CIL-0416,Vía Las Palmas,Columna,Mezclas Del Valle,28,15/07/2026,28,15,458.0,"9,1",22.0,A. Gomez
+CIL-0247,Colegio Bello Oriente,Losa,Concretera Andina,21,2026-04-29,28,100,sin dato,11.6,29.5,M. Cardona
+CIL-0865,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-05-01,28,150,571.9,10.0,19.1,M. Cardona
+CIL-0445,Vía Las Palmas,Losa,Mezclas Del Valle,21,2026-04-13,2,100,110.2,11.2,19.8,J. Restrepo
+CIL-0910,Puente La Iguana,Viga,Concretera Andina,28,2026-03-04,7,150,402.0,4.0,28.0,M. Cardona
+CIL-0834,Hospital Itagüí,Columna,Premezclados Norte,28,19/08/2026,14,150,480.9,10.0,12.6,A. Gomez
+CIL-0052,Puente La Iguana,Viga,Premezclados Norte,4000 psi,2026-02-21,7,150,351.4,12.8,24.3,A. Gomez
+CIL-0170, Colegio Bello Oriente,Viga,Mezclas Del Valle,4000 psi,2026-06-24,28,100,213.1,17.3,18.7,A. Gomez
+CIL-0980,Puente La Iguana,Viga,  Concretera Andina  ,28,06/08/2026,7,150,381.8,10.5,26.2,A. Gomez
+CIL-0406,Vía Las Palmas,Zapata,Mezclas Del Valle,21 MPa,2026-08-19,28,100,"161,4",11.5,23.2,L. Zapata
+CIL-0039,Puente La Iguana,Columna,Concretera Andina,28,2026-09-21,14,150,506.6,8.0,20.3,A. Gomez
+CIL-0965,puente la iguana ,Columna,Concretera Andina,28,2026-05-11,14,150,457.0,10.0,21.9,J. Restrepo
+CIL-0504,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-10-20,28,100,206.5,12.3,22.3,J. Restrepo
+CIL-1032,Colegio Bello Oriente,Viga,  Concretera Andina  ,28,2026-05-25,28,100,218.4,"13,3",21.1,J. Restrepo
+CIL-0912,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-11-06,28,150,457.3,14.7,22.9,A. Gomez
+CIL-1101,Hospital Itagüí,Losa,premezclados norte ,28 MPa,2026-11-25,28,10,"264,5",11.3,22.0,M. Cardona
+CIL-0761,Colegio Bello Oriente,Zapata,Concretera Andina,21 MPa,04/07/2026,28,150,432.0,16.6,23.0,M. Cardona
+CIL-1159,Puente La Iguana,Losa,Concretera Andina,28,2026-10-20,28,100,303.9,7.2,28.5,L. Zapata
+CIL-1059,Colegio Bello Oriente,Muro,Concretera Andina,4000 psi,2026-06-05,28,150,410.3,15.0,17.1,M. Cardona
+CIL-1022,  Puente La Iguana  ,Columna,Premezclados Norte,28,06/06/2026,28,150,591.5,10.4,19.0,M. Cardona
+CIL-0677,Hospital Itagüí,Losa,Mezclas Del Valle,21,21/11/2026,14,150,326.8,10.7,22.5,A. Gomez
+CIL-0027,Puente La Iguana,Zapata,Premezclados Norte,21,05/11/2026,28,100,185.3,8.1,18.6,L. Zapata
+CIL-0412,Torre Laureles,Muro,Concretera Andina,28,2026-10-01,28,150,613.9,8.2,27.7,L. Zapata
+CIL-1043,Colegio Bello Oriente,Losa,Concretera Andina,28 MPa,22/05/2026,14,150,351.2,19.5,20.7,J. Restrepo
+CIL-0555,Puente La Iguana,VIGA,Premezclados Norte,4000 psi,2026-04-08,7,150,398.0,11.1,22.8,J. Restrepo
+CIL-0327,Vía Las Palmas,Zapata,Mezclas Del Valle,21,2026-10-24,7,100,124.5,,18.0,L. Zapata
+CIL-0114,Colegio Bello Oriente,Zapata,mezclas del valle ,21,2026-09-17,28,150,333.1,15.2,sin dato,J. Restrepo
+CIL-0773,Vía Las Palmas,Columna,  Mezclas Del Valle  ,35,2026-06-10,7,150,"525,9",11.1,24.6,M. Cardona
+CIL-0323,Colegio Bello Oriente,Viga,Concretera Andina,4000 psi,2026-09-24,14,100,"219,5",13.9,21.0,M. Cardona
+CIL-0276,Vía Las Palmas,Columna,Mezclas Del Valle,28,2026-07-24,28,100,229.2,9.7,24.1,M. Cardona
+CIL-0871,Colegio Bello Oriente,Columna,Concretera Andina,35,19/09/2026,280,100,"204,2",13.8,18.3,L. Zapata
+CIL-0955,Torre Laureles,Viga,  Premezclados Norte  ,28,21/11/2026,28,150,593.6,N/A,20.7,L. Zapata
+CIL-1154,Torre Laureles,Zapata,Concretera Andina,21,17/06/2026,14,100,147.6,12.4,21.2,L. Zapata
+CIL-0013,Hospital Itagüí,Losa,Premezclados Norte,21,2026-03-25,7,150,280.5,9.5,22.7,M. Cardona
+CIL-0594,Torre Laureles,Losa,Premezclados Norte,4000 psi,2026-03-21,7,150,327.9,15.4,21.2,A. Gomez
+CIL-0749,Torre Laureles,Columna,Concretera Andina,28,14/04/2026,14,100,264.1,12.5,23.3,L. Zapata
+CIL-1107,Colegio Bello Oriente,Losa,Concretera Andina,28,2026-09-24,28,100,234.8,15.3,24.2,J. Restrepo
+CIL-0004,Puente La Iguana,Viga,PREMEZCLADOS NORTE ,28,2026-07-17,14,100,204.6,"7,1",16.4,L. Zapata
+CIL-0512,Colegio Bello Oriente,Losa,Concretera Andina,4000 psi,10/08/2026,7,100,176.0,14.9,27.4,A. Gomez
+CIL-0777,Torre Laureles,Columna,Concretera Andina,35,2026-07-22,28,150,701.0,11.9,26.0,A. Gomez
+CIL-1003,Vía Las Palmas,Viga,Mezclas Del Valle,4000 psi,2026-03-10,28,100,"233,5",9.3,23.8,L. Zapata
+CIL-0895,Vía Las Palmas,Muro,Mezclas Del Valle,21,28/07/2026,7,150,256.3,10.9,21.5,L. Zapata
+CIL-1074,Puente La Iguana,Viga,Premezclados Norte,28,2026-05-09,28,150,"523,1",12.1,22.8,A. Gomez
+CIL-0503, Colegio Bello Oriente,Columna,Concretera Andina,35,2026-06-15,28,15,531.4,14.2,24.2,L. Zapata
+CIL-0698,Colegio Bello Oriente,Muro,  Mezclas Del Valle  ,28,2026-10-03,28,150,494.8,14.7,23.1,M. Cardona
+CIL-0550,Vía Las Palmas,Columna,Mezclas Del Valle,28,14/09/2026,7,100,154.5,10.6,21.8,L. Zapata
+CIL-0651,Torre Laureles,Losa,Concretera Andina,21,13/07/2026,14,150,345.7,11.4,17.0,A. Gomez
+CIL-0875,Hospital Itagüí,Muro, Premezclados Norte,28,2026-10-23,28,100,237.8,14.3,21.7,L. Zapata
+CIL-0707,Torre Laureles,Viga,Premezclados Norte,4000 psi,2026-07-11,28,150,614.4,,17.9,J. Restrepo
+CIL-0072,Torre Laureles,Columna,Concretera Andina,28,2026-06-26,7,100,190.9,8.5,25.6,A. Gomez
+CIL-0192,Vía Las Palmas,Muro,Mezclas Del Valle,28,2026-02-06,7,150,346.4,9.9,25.1,L. Zapata
+CIL-0638,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-06-12,28,100,"250,3",17.7,25.6,M. Cardona
+CIL-0317,Vía Las Palmas,Zapata,Mezclas Del Valle,21,2026-09-22,7,150,228.8,"10,9",19.7,M. Cardona
+CIL-0943,Puente La Iguana,Columna,Premezclados Norte,28,18/03/2026,28,100,236.1,8.7,29.3,J. Restrepo
+CIL-0559,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,26/02/2026,28,150,"404,3",sin dato,23.9,J. Restrepo
+CIL-1008,Hospital Itagüí,Zapata,Mezclas Del Valle,3000 psi,2026-09-09,7,100,104.0,8.0,sin dato,A. Gomez
+CIL-0028,Hospital Itagüí,Zapata,Premezclados Norte,21,2026-09-10,28,100,184.2,12.8,21.2,M. Cardona
+CIL-0217,Hospital Itagüí,Viga,Premezclados Norte,4000 psi,2026-07-11,7,150,419.4,10.4,25.4,A. Gomez
+CIL-0195,Puente La Iguana,Losa,Concretera Andina,21,2026-06-11,28,150,438.2,12.9,22.7,A. Gomez
+CIL-0700,Colegio Bello Oriente,Viga,MEZCLAS DEL VALLE,28,2026-06-04,7,150,"350,6",15.6,23.0,J. Restrepo
+CIL-0380,Hospital Itagüí,Losa,Premezclados Norte,28,2026-09-02,28,100,281.5,8.6,27.0,J. Restrepo
+CIL-0463,Torre Laureles,Viga,PREMEZCLADOS NORTE,28,22/06/2026,14,100,"211,1",8.7,21.7,J. Restrepo
+CIL-0898,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,11/02/2026,28,150,525.6,"16,0",20.5,J. Restrepo
+CIL-0854,Puente La Iguana,  Losa  ,Concretera Andina,21,2026-08-26,28,150,331.5,14.2,21.2,J. Restrepo
+CIL-0457,Colegio Bello Oriente,Columna,  Concretera Andina  ,28,2026-07-17,14,150,528.9,-,20.9,A. Gomez
+CIL-0046,Puente La Iguana,  Viga  ,Concretera Andina,28 MPa,2026-08-22,14,150,531.3,"8,5",23.1,M. Cardona
+CIL-0486,Puente La Iguana,Losa,Concretera Andina,28 MPa,2026-09-22,14,10,"265,1",-,25.7,M. Cardona
+CIL-0851,  Puente La Iguana  ,Columna,Concretera Andina,28,2026-05-23,28,150,492.1,14.1,18.4,A. Gomez
+CIL-1132,Vía Las Palmas,Viga, Concretera Andina,28,11/08/2026,28,150,523.8,11.0,19.6,M. Cardona
+CIL-0139,Hospital Itagüí,Viga,premezclados norte ,28,07/07/2026,14,150,524.9,10.0,29.9,J. Restrepo
+CIL-0190,Colegio Bello Oriente,Losa,Concretera Andina,21 MPa,2026-07-24,28,150,"392,5",12.3,29.6,L. Zapata
+CIL-0577,Vía Las Palmas,Columna,Concretera Andina,5000 psi,2026-02-27,14,150,679.1,4.4,23.3,J. Restrepo
+CIL-0422,  Hospital Itagüí  ,Zapata,Mezclas Del Valle,3000 psi,17/02/2026,7,150,271.3,"9,2",17.9,L. Zapata
+CIL-1076,Colegio Bello Oriente,Losa,Concretera Andina,21,2026-10-14,28,150,488.4,13.2,16.3,L. Zapata
+CIL-0290,Hospital Itagüí,Zapata,MEZCLAS DEL VALLE,21,05/09/2026,28,150,"371,5",10.8,24.6,J. Restrepo
+CIL-0759,Vía Las Palmas, Viga,Mezclas Del Valle,28,2026-03-28,14,15,"492,9",12.3,23.6,A. Gomez
+CIL-0251,Hospital Itagüí,Viga,mezclas del valle ,28,06/10/2026,7,150,324.7,9.3,22.9,L. Zapata
+CIL-0159,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,14/11/2026,14,150,343.4,10.7,22.7,L. Zapata
+CIL-1004,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,11/07/2026,7,150,355.9,12.5,24.1,L. Zapata
+CIL-0755,Puente La Iguana, Columna,Concretera Andina,28,16/07/2026,7,150,390.3,11.8,17.4,L. Zapata
+CIL-0385,Puente La Iguana,zapata ,Premezclados Norte,3000 psi,21/08/2026,14,100,157.6,14.8,25.0,M. Cardona
+CIL-0660,Colegio Bello Oriente,  Columna  ,Concretera Andina,28,2026-08-08,28,100,229.2,16.0,19.8,J. Restrepo
+CIL-0661,Vía Las Palmas,Losa,Concretera Andina,28,18/02/2026,28,150,639.1,9.2,20.0,L. Zapata
+CIL-0858,Vía Las Palmas,Muro,Concretera Andina,21,2026-04-29,7,100,"140,5",12.1,22.6,M. Cardona
+CIL-0148,  Colegio Bello Oriente  ,Muro,Mezclas Del Valle,4000 psi,2026-09-03,28,100,"186,3","18,0",20.9,A. Gomez
+CIL-0229,Puente La Iguana,Zapata,Concretera Andina,21,2026-10-03,2,100,206.9,"10,3",20.5,M. Cardona
+CIL-1057,Vía Las Palmas,Viga,Concretera Andina,28,2026-11-28,28,150,493.8,13.5,22.4,J. Restrepo
+CIL-0364,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-03-11,28,150,463.7,14.3,22.8,A. Gomez
+CIL-0563,Colegio Bello Oriente,Columna,Mezclas Del Valle,5000 psi,15/09/2026,14,150,425.3,18.5,24.0,A. Gomez
+CIL-0628,Hospital Itagüí,Losa,Premezclados Norte,21,25/02/2026,14,150,374.0,10.8,20.2,M. Cardona
+CIL-0990,Hospital Itagüí,Viga,Premezclados Norte,28,02/03/2026,28,100,244.6,150.0,29.9,J. Restrepo
+CIL-1001,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-09-08,7,150,328.9,11.6,22.9,L. Zapata
+CIL-0517,Vía Las Palmas,Losa,Mezclas Del Valle,28,28/09/2026,28,100,199.4,10.0,22.5,M. Cardona
+CIL-0056,Hospital Itagüí,Muro,Mezclas Del Valle,21,2026-04-11,28,150,"379,3",13.0,19.9,L. Zapata
+CIL-0958, Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-07-24,28,150,,,28.0,A. Gomez
+CIL-0330,Puente La Iguana,Viga,Concretera Andina,28,27/06/2026,28,150,"557,6",11.1,25.3,A. Gomez
+CIL-1115,Vía Las Palmas,Muro,Concretera Andina,3000 psi,2026-09-15,28,150,405.2,12.9,27.4,L. Zapata
+CIL-0922,Torre Laureles,Columna,Premezclados Norte,28,2026-10-21,14,150,492.4,12.0,21.0,L. Zapata
+CIL-0986,Puente La Iguana,Zapata,CONCRETERA ANDINA,21,2026-05-09,28,150,"432,2",5.8,21.5,J. Restrepo
+CIL-0244,Colegio Bello Oriente, Columna,Mezclas Del Valle,35,31/07/2026,28,150,579.0,13.7,26.0,M. Cardona
+CIL-0754,  Hospital Itagüí  ,Zapata,Premezclados Norte,21 MPa,2026-03-30,28,100,208.8,11.2,21.0,L. Zapata
+CIL-0491,Torre Laureles,Columna,Concretera Andina,28,2026-08-18,28,150,561.9,"12,1",19.7,A. Gomez
+CIL-0673,Puente La Iguana,Muro,Concretera Andina,28,2026-06-25,28,150,717.6,13.6,21.6,M. Cardona
+CIL-0262,Vía Las Palmas,Columna, Mezclas Del Valle,35,2026-06-05,28,100,304.0,15.4,20.5,A. Gomez
+CIL-0101,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-03-21,7,150,289.5,17.9,18.0,A. Gomez
+CIL-1149,Hospital Itagüí,Losa,Premezclados Norte,28,2026-03-11,28,150,-,12.0,17.4,M. Cardona
+CIL-0682,Hospital Itagüí,Zapata,Mezclas Del Valle,21,2026-05-30,14,150,392.3,11.2,23.2,A. Gomez
+CIL-0797, Colegio Bello Oriente,Losa,Concretera Andina,21,12/09/2026,7,150,303.6,14.8,18.6,A. Gomez
+CIL-0374,Torre Laureles,Zapata,Concretera Andina,21,2026-04-10,14,150,"300,5",10.9,-,M. Cardona
+CIL-1105,Hospital Itagüí,  Columna  ,Premezclados Norte,35,2026-07-14,14,150,"610,6",11.6,24.2,L. Zapata
+CIL-1156,Puente La Iguana,Losa,Concretera Andina,21,2026-03-02,28,100,169.4,14.1,13.2,M. Cardona
+CIL-0708,Colegio Bello Oriente,Columna,Concretera Andina,35,07/11/2026,28,150,651.8,13.9,18.5,L. Zapata
+CIL-0609,Puente La Iguana,muro ,  Concretera Andina  ,21,2026-11-11,14,150,366.2,9.4,22.3,L. Zapata
+CIL-0293,Puente La Iguana,Losa,Premezclados Norte,28,2026-04-07,280,100,263.6,9.2,20.4,J. Restrepo
+CIL-0929,Colegio Bello Oriente,  Losa  ,Mezclas Del Valle,28,2026-08-01,28,15,374.5,"15,5",16.1,M. Cardona
+CIL-1075,Hospital Itagüí,Muro,Mezclas Del Valle,28 MPa,2026-05-11,7,150,"344,4",14.5,17.5,J. Restrepo
+CIL-1192,Vía Las Palmas,Losa,Concretera Andina,21,22/08/2026,7,150,237.3,-,27.5,J. Restrepo
+CIL-0379,Hospital Itagüí,Muro,Premezclados Norte,28,01/10/2026,28,100,252.4,9.2,23.3,L. Zapata
+CIL-0442,Puente La Iguana,Viga,Premezclados Norte,28,2026-11-02,14,150,513.5,10.1,19.3,A. Gomez
+CIL-0402,Colegio Bello Oriente,COLUMNA,Concretera Andina,28,21/03/2026,28,150,411.6,21.0,25.2,J. Restrepo
+CIL-0680,Vía Las Palmas,Columna, Mezclas Del Valle,4000 psi,2026-08-14,28,100,"240,7",11.0,28.9,L. Zapata
+CIL-0484,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-07-08,28,150,427.4,11.2,19.3,M. Cardona
+CIL-1179,Puente La Iguana,Losa,Concretera Andina,28,2026-07-04,28,100,253.8,10.7,28.0,L. Zapata
+CIL-0434,  Puente La Iguana  ,Losa,Premezclados Norte,28,2026-06-30,7,150,406.9,9.7,19.9,A. Gomez
+CIL-0344,Vía Las Palmas,Losa,MEZCLAS DEL VALLE,21,2026-07-22,7,150,239.2,13.2,20.3,A. Gomez
+CIL-1108,Puente La Iguana,Zapata,Premezclados Norte,21,09/10/2026,28,15,"390,1",14.0,18.0,M. Cardona
+CIL-1106,Hospital Itagüí,Zapata,Premezclados Norte,21 MPa,21/05/2026,14,150,383.9,5.5,18.8,J. Restrepo
+CIL-0879,Torre Laureles,Columna,Concretera Andina,35,2026-10-19,28,150,548.8,8.7,23.2,J. Restrepo
+CIL-0359,Vía Las Palmas,Zapata,Concretera Andina,21,2026-04-28,7,150,193.1,9.3,21.2,L. Zapata
+CIL-0640,Torre Laureles,Viga,Premezclados Norte,28,2026-06-26,7,150,400.4,10.6,24.2,L. Zapata
+CIL-0718,Torre Laureles,Losa,Concretera Andina,21,2026-02-17,14,150,366.6,8.9,21.2,L. Zapata
+CIL-0392,Hospital Itagüí,Zapata,Premezclados Norte,21,2026-10-12,7,150,267.2,150.0,999.0,L. Zapata
+CIL-0130,Hospital Itagüí,Losa, Premezclados Norte,3000 psi,2026-06-18,7,100,122.8,9.0,25.3,A. Gomez
+CIL-0134,Hospital Itagüí,Losa,Mezclas Del Valle,21,2026-08-13,28,150,412.3,7.5,22.0,J. Restrepo
+CIL-1082,Torre Laureles,Muro, Premezclados Norte,21,2026-05-09,280,100,"179,0",10.1,19.8,J. Restrepo
+CIL-1112,Torre Laureles,Losa,Concretera Andina,4000 psi,2026-05-06,28,150,-556.8,9.5,20.4,A. Gomez
+CIL-0150,Hospital Itagüí,Losa,Mezclas Del Valle,21,2026-11-30,14,150,sin dato,"12,2",18.1,A. Gomez
+CIL-0164,Torre Laureles,Losa,Premezclados Norte,28,2026-05-08,7,150,361.6,"11,0",26.7,A. Gomez
+CIL-0499,colegio bello oriente ,Zapata,Mezclas Del Valle,21 MPa,2026-09-10,28,10,N/A,15.2,22.3,L. Zapata
+CIL-0037,Torre Laureles,Viga,Concretera Andina,28,2026-11-02,28,150,681.4,9.0,32.4,L. Zapata
+CIL-0724,  Torre Laureles  ,Losa,Premezclados Norte,28,2026-06-17,14,150,534.6,9.6,26.6,M. Cardona
+CIL-0913,Colegio Bello Oriente,Losa,Concretera Andina,21,2026-05-22,7,150,225.6,16.2,26.1,M. Cardona
+CIL-0349,Puente La Iguana,Columna,Premezclados Norte,35,2026-10-10,7,150,"446,0",12.6,19.9,L. Zapata
+CIL-0016,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-07-31,28,150,444.6,13.4,25.5,M. Cardona
+CIL-0448,Puente La Iguana,Columna,  Concretera Andina  ,28,2026-03-11,28,10,299.1,11.7,21.7,J. Restrepo
+CIL-0505,Colegio Bello Oriente,Viga,Concretera Andina,28,18/08/2026,28,150,506.6,17.4,21.1,J. Restrepo
+CIL-0386,Puente La Iguana,Columna,Premezclados Norte,28,2026-04-22,28,150,593.7,11.1,22.8,M. Cardona
+CIL-0335,Puente La Iguana,Viga,Premezclados Norte,28,06/10/2026,7,100,177.7,9.5,24.4,M. Cardona
+CIL-0257,Torre Laureles,viga ,Concretera Andina,28,2026-11-17,28,150,436.7,8.9,20.0,A. Gomez
+CIL-0711,Hospital Itagüí,Losa,Mezclas Del Valle,3000 psi,21/07/2026,28,150,361.3,11.8,20.4,A. Gomez
+CIL-1145,Colegio Bello Oriente,Losa,Mezclas Del Valle,4000 psi,2026-03-06,28,150,468.7,14.2,-,A. Gomez
+CIL-1160,Vía Las Palmas,Zapata,Mezclas Del Valle,21,01/05/2026,28,150,"329,3",10.5,19.2,M. Cardona
+CIL-0565,Colegio Bello Oriente,Muro,MEZCLAS DEL VALLE,28 MPa,2026-05-01,14,100,218.9,17.3,27.2,L. Zapata
+CIL-0973,Hospital Itagüí,Viga,  Premezclados Norte  ,28,04/11/2026,7,100,165.0,10.7,24.0,A. Gomez
+CIL-1119,vía las palmas ,losa ,Mezclas Del Valle,28 MPa,2026-11-09,28,150,523.0,7.9,21.6,J. Restrepo
+CIL-0532,Puente La Iguana,Viga,Premezclados Norte,28,2026-10-30,7,150,"364,8",10.6,23.0,M. Cardona
+CIL-0782,Hospital Itagüí,Viga,Premezclados Norte,28,2026-02-11,28,100,"265,9",9.9,23.6,M. Cardona
+CIL-0655,Vía Las Palmas,Columna,Mezclas Del Valle,35,31/07/2026,28,15,668.9,13.6,24.2,J. Restrepo
+CIL-0429,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-06-03,28,150,401.0,"13,3",20.3,A. Gomez
+CIL-0545,Puente La Iguana,Viga,Concretera Andina,28,2026-03-25,28,150,578.3,13.3,27.3,A. Gomez
+CIL-0519,Hospital Itagüí,Zapata,Premezclados Norte,21,29/08/2026,28,150,408.3,11.8,19.3,M. Cardona
+CIL-0944,Vía Las Palmas,Viga,mezclas del valle ,28,03/08/2026,28,150,484.8,11.8,18.2,J. Restrepo
+CIL-0289,Torre Laureles,Viga,Concretera Andina,28,09/06/2026,28,150,588.4,12.4,20.9,L. Zapata
+CIL-0340,Torre Laureles,VIGA,Premezclados Norte,28,22/06/2026,7,150,410.1,6.3,24.5,J. Restrepo
+CIL-0172,Vía Las Palmas,Columna,Mezclas Del Valle,28,2026-07-04,28,10,190.3,13.2,27.4,L. Zapata
+CIL-0867, Vía Las Palmas,Muro,Concretera Andina,21,2026-11-17,14,150,"302,3",9.3,16.4,M. Cardona
+CIL-0051,Torre Laureles,LOSA,Concretera Andina,28,2026-09-30,14,150,480.8,13.0,14.8,M. Cardona
+CIL-0426,Hospital Itagüí,Columna, Premezclados Norte,5000 psi,2026-05-11,28,150,744.5,8.9,16.9,A. Gomez
+CIL-1067, Puente La Iguana,Losa,Premezclados Norte,28,2026-07-03,28,150,"539,9",9.4,19.3,M. Cardona
+CIL-0537,Torre Laureles,Viga,Premezclados Norte,28,2026-11-09,28,150,589.0,7.1,20.1,J. Restrepo
+CIL-0798,Puente La Iguana,Losa,CONCRETERA ANDINA,28,25/04/2026,28,150,445.1,13.1,999.0,L. Zapata
+CIL-0425,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-04-18,28,150,551.0,9.7,15.0,J. Restrepo
+CIL-0352,Puente La Iguana,Losa,Premezclados Norte,21,2026-08-10,28,150,433.5,12.3,20.6,L. Zapata
+CIL-0152,Hospital Itagüí,Zapata,Premezclados Norte,21,11/07/2026,14,150,344.3,10.6,22.6,L. Zapata
+CIL-0681,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-07-31,28,15,4716.0,7.0,19.0,M. Cardona
+CIL-0587,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,11/02/2026,28,100,284.9,"21,1",20.1,L. Zapata
+CIL-0238,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,2026-10-29,14,15,"383,2",13.7,25.8,M. Cardona
+CIL-0032,Hospital Itagüí,Losa,Mezclas Del Valle,28 MPa,14/09/2026,28,100,247.6,10.8,20.3,J. Restrepo
+CIL-0093,Hospital Itagüí,Viga,Mezclas Del Valle,28,20/07/2026,28,150,"544,6",7.8,16.9,M. Cardona
+CIL-0685,colegio bello oriente ,Columna,Mezclas Del Valle,28,2026-03-31,7,150,368.6,14.1,26.5,J. Restrepo
+CIL-1038,Torre Laureles,Viga,Concretera Andina,28,05/09/2026,28,150,591.1,10.7,24.3,M. Cardona
+CIL-0779,Hospital Itagüí,Columna,Premezclados Norte,35,2026-10-10,7,150,435.4,13.0,25.7,M. Cardona
+CIL-0683,Colegio Bello Oriente,Muro,Concretera Andina,21,2026-08-29,7,150,"298,0",13.6,18.9,M. Cardona
+CIL-0432,Colegio Bello Oriente,Columna,  Concretera Andina  ,28,17/07/2026,28,150,455.1,"16,3",17.7,J. Restrepo
+CIL-0480,Vía Las Palmas,Losa,Concretera Andina,28 MPa,2026-09-10,7,100,163.2,10.7,18.0,J. Restrepo
+CIL-0398,Torre Laureles,Viga,Premezclados Norte,4000 psi,2026-05-05,7,150,396.9,10.3,16.1,J. Restrepo
+CIL-1157,Puente La Iguana,Losa,Premezclados Norte,21 MPa,2026-05-23,28,150,451.3,N/A,30.1,J. Restrepo
+CIL-0225,Colegio Bello Oriente,Columna,Concretera Andina,28,2026-02-04,28,150,"516,6",18.3,27.6,M. Cardona
+CIL-0551,Torre Laureles,Viga,Premezclados Norte,28,2026-04-18,28,100,252.9,11.7,24.9,L. Zapata
+CIL-0570,Hospital Itagüí,  Viga  ,Premezclados Norte,28,2026-02-24,7,150,336.8,"12,8",23.0,L. Zapata
+CIL-0396,Torre Laureles,Columna,concretera andina ,28,2026-10-27,7,150,"311,6",11.4,sin dato,L. Zapata
+CIL-0356,Colegio Bello Oriente,Zapata,Concretera Andina,21,23/03/2026,7,150,"344,2",10.3,20.6,A. Gomez
+CIL-1181,Hospital Itagüí,Muro,Premezclados Norte,21,11/04/2026,28,100,192.2,9.7,20.3,J. Restrepo
+CIL-1045,Vía Las Palmas,Viga,Concretera Andina,28,2026-11-14,28,150,588.2,13.0,25.1,J. Restrepo
+CIL-0717,Puente La Iguana,muro ,Concretera Andina,28,2026-08-28,28,100,210.9,12.8,22.5,A. Gomez
+CIL-1014,Torre Laureles,Losa,Premezclados Norte,4000 psi,2026-06-19,28,150,"552,5",6.7,29.8,J. Restrepo
+CIL-1069,Hospital Itagüí,Viga,Premezclados Norte,28,24/03/2026,7,100,166.1,11.4,20.6,A. Gomez
+CIL-0911,Puente La Iguana,Columna,Premezclados Norte,28,2026-04-16,28,100,251.9,10.6,20.8,A. Gomez
+CIL-0034,Puente La Iguana,Losa,Premezclados Norte,21,2026-02-06,28,150,458.2,11.7,17.6,A. Gomez
+CIL-0487,TORRE LAURELES,Losa,Premezclados Norte,21,2026-07-31,7,15,263.2,N/A,25.7,L. Zapata
+CIL-0431,HOSPITAL ITAGÜÍ,Columna,Mezclas Del Valle,35,2026-02-04,280,150,439.5,7.2,27.9,L. Zapata
+CIL-0137,Torre Laureles,Losa,Concretera Andina,3000 psi,2026-10-28,28,150,317.3,11.3,18.7,M. Cardona
+CIL-0915,Vía Las Palmas,Muro,Mezclas Del Valle,21,23/10/2026,28,150,331.9,10.1,19.1,M. Cardona
+CIL-0242,Puente La Iguana,Muro,CONCRETERA ANDINA,28,25/05/2026,7,150,405.6,13.2,19.4,A. Gomez
+CIL-0227,Hospital Itagüí,Viga,Premezclados Norte,28,07/08/2026,7,100,151.0,10.7,21.3,L. Zapata
+CIL-0630,Colegio Bello Oriente,Losa,concretera andina ,3000 psi,2026-10-12,28,150,440.2,14.4,21.6,J. Restrepo
+CIL-0263,VÍA LAS PALMAS,Zapata,Mezclas Del Valle,21,2026-05-21,28,150,386.8,"10,6",23.8,M. Cardona
+CIL-0342,Torre Laureles,Columna,Concretera Andina,28,2026-10-01,7,150,"344,1",11.2,23.0,M. Cardona
+CIL-0887,Torre Laureles,Losa,Concretera Andina,21 MPa,2026-06-12,28,150,449.7,8.3,19.5,J. Restrepo
+CIL-0173,Puente La Iguana,Losa,  Premezclados Norte  ,28,20/08/2026,280,150,378.5,"11,3",22.6,A. Gomez
+CIL-0033,Torre Laureles,Zapata,Concretera Andina,3000 psi,2026-10-08,7,15,352.8,11.4,20.3,L. Zapata
+CIL-0954,Colegio Bello Oriente,Columna,MEZCLAS DEL VALLE,4000 psi,2026-06-30,28,150,457.6,15.4,23.5,M. Cardona
+CIL-0556,Hospital Itagüí,Columna,Mezclas Del Valle,35,2026-11-17,7,150,428.0,10.1,22.6,L. Zapata
+CIL-0925,Puente La Iguana,Muro,premezclados norte ,4000 psi,2026-04-17,28,100,283.9,13.5,21.3,J. Restrepo
+CIL-0129,PUENTE LA IGUANA,Muro,Premezclados Norte,28 MPa,2026-02-14,28,150,465.3,sin dato,29.2,J. Restrepo
+CIL-0822,Colegio Bello Oriente,Losa,Concretera Andina,28,2026-06-04,28,100,"170,9","20,5",22.1,M. Cardona
+CIL-0140,Hospital Itagüí,Columna, Mezclas Del Valle,35,28/05/2026,28,150,694.7,7.7,19.0,M. Cardona
+CIL-0574,Puente La Iguana,Muro,Concretera Andina,21,29/09/2026,7,15,349.5,12.5,19.1,A. Gomez
+CIL-0128,Torre Laureles,muro ,Premezclados Norte,3000 psi,2026-09-29,28,150,N/A,12.3,25.7,M. Cardona
+CIL-0752,Colegio Bello Oriente,Muro,Concretera Andina,21,2026-06-22,28,150,470.9,12.0,24.5,A. Gomez
+CIL-0310,Puente La Iguana,  Columna  ,Concretera Andina,35,2026-03-19,28,150,618.5,11.0,-,J. Restrepo
+CIL-0787,Hospital Itagüí,Viga,Premezclados Norte,28,2026-08-06,28,150,538.4,8.3,19.2,J. Restrepo
+CIL-1023,Vía Las Palmas,Columna,Concretera Andina,35,2026-10-14,28,100,311.8,9.4,22.7,J. Restrepo
+CIL-1168,Hospital Itagüí,Columna,Mezclas Del Valle,35,02/02/2026,14,100,"267,0",8.7,25.7,J. Restrepo
+CIL-0248,Puente La Iguana,Columna,Concretera Andina,35,12/02/2026,28,150,724.4,"7,5",17.7,A. Gomez
+CIL-0011,Hospital Itagüí,Viga,Premezclados Norte,28,12/11/2026,14,100,223.6,8.8,25.1,A. Gomez
+CIL-0572,Torre Laureles,Losa,Premezclados Norte,28,17/02/2026,28,150,528.0,12.4,23.8,M. Cardona
+CIL-0635,Colegio Bello Oriente,Columna,concretera andina ,28,2026-09-08,28,100,226.6,19.8,14.8,A. Gomez
+CIL-0501,Vía Las Palmas,Columna,Concretera Andina,35,28/05/2026,7,15,439.2,N/A,15.7,L. Zapata
+CIL-0932,Puente La Iguana,Losa,Concretera Andina,28,23/04/2026,28,100,-,8.8,20.0,L. Zapata
+CIL-0123,puente la iguana ,  Viga  ,Premezclados Norte,28 MPa,2026-04-11,14,150,"5314,0",11.5,25.5,L. Zapata
+CIL-0197,Torre Laureles,Losa,Premezclados Norte,28,20/11/2026,7,150,376.8,8.6,18.3,M. Cardona
+CIL-0988,Hospital Itagüí,Muro,mezclas del valle ,28,2026-07-25,7,100,137.3,9.4,19.3,A. Gomez
+CIL-1086,COLEGIO BELLO ORIENTE,Muro,Mezclas Del Valle,28,27/05/2026,14,150,"472,2",13.4,15.3,J. Restrepo
+CIL-0117,Puente La Iguana,Zapata,Concretera Andina,21 MPa,03/10/2026,14,15,375.8,8.9,25.3,A. Gomez
+CIL-1026,Colegio Bello Oriente,Zapata,Concretera Andina,21,24/07/2026,7,150,267.8,15.3,21.4,M. Cardona
+CIL-0381,Torre Laureles,Muro,Concretera Andina,21,2026-10-17,14,150,381.1,9.8,21.1,A. Gomez
+CIL-0184,VÍA LAS PALMAS,losa ,Mezclas Del Valle,21 MPa,02/09/2026,28,150,318.0,10.5,23.5,J. Restrepo
+CIL-0203,Hospital Itagüí,Viga, Mezclas Del Valle,28 MPa,15/07/2026,14,150,450.0,9.7,22.6,L. Zapata
+CIL-0906,Colegio Bello Oriente,Zapata,Mezclas Del Valle,21,2026-03-30,28,100,152.9,18.9,23.8,A. Gomez
+CIL-0899,Vía Las Palmas,Columna,Concretera Andina,28 MPa,2026-07-21,7,150,401.4,6.8,20.2,M. Cardona
+CIL-0619,Vía Las Palmas,Columna,Concretera Andina,28,2026-08-01,28,150,536.1,7.2,17.7,J. Restrepo
+CIL-0676,Puente La Iguana,Losa,Premezclados Norte,28,2026-11-24,28,100,260.0,13.5,25.1,L. Zapata
+CIL-0982, Vía Las Palmas,Losa,CONCRETERA ANDINA,21,18/02/2026,28,150,332.2,13.9,19.0,J. Restrepo
+CIL-0471,Puente La Iguana,Viga,Premezclados Norte,28,03/04/2026,28,100,"242,2",10.7,20.2,J. Restrepo
+CIL-0441,Vía Las Palmas,Muro,Mezclas Del Valle,28,2026-11-02,28,150,546.1,9.1,19.0,A. Gomez
+CIL-0933,Torre Laureles,Muro,  Premezclados Norte  ,28,2026-10-05,28,150,518.3,9.3,16.3,A. Gomez
+CIL-0315,Torre Laureles,  Zapata  ,Premezclados Norte,21,23/11/2026,28,150,385.8,8.8,24.0,L. Zapata
+CIL-0038,Vía Las Palmas,Zapata,Mezclas Del Valle,3000 psi,2026-07-20,28,100,158.6,N/A,23.0,M. Cardona
+CIL-0852,Puente La Iguana,Losa,Premezclados Norte,21,02/07/2026,28,150,454.5,"8,5",24.0,L. Zapata
+CIL-0449,Vía Las Palmas,Losa,Mezclas Del Valle,21,2026-06-05,28,150,353.5,"9,3",999.0,L. Zapata
+CIL-0817,Torre Laureles,Columna,Concretera Andina,28,18/03/2026,7,150,473.0,11.1,24.8,L. Zapata
+CIL-0745,Puente La Iguana,Losa,premezclados norte ,21,22/06/2026,28,150,"460,3",10.4,23.8,M. Cardona
+CIL-0722,Torre Laureles,Viga,Premezclados Norte,28,2026-07-07,28,150,488.3,14.6,21.0,J. Restrepo
+CIL-0641,Vía Las Palmas,Muro, Mezclas Del Valle,21 MPa,2026-03-20,28,150,398.3,10.5,20.0,L. Zapata
+CIL-0624,Torre Laureles, Columna,Concretera Andina,35 MPa,29/10/2026,14,150,603.9,11.8,15.0,M. Cardona
+CIL-0995,vía las palmas ,Columna,Mezclas Del Valle,35,2026-05-23,28,150,-,9.3,28.6,M. Cardona
+CIL-0770,  Colegio Bello Oriente  ,Muro,Concretera Andina,28,2026-07-31,28,150,"542,3",22.0,21.7,J. Restrepo
+CIL-0061,Hospital Itagüí,Losa,Premezclados Norte,28,2026-06-23,7,100,188.2,11.4,22.0,M. Cardona
+CIL-1177,Torre Laureles,Columna,Concretera Andina,35,2026-03-20,28,150,758.8,13.1,21.1,A. Gomez
+CIL-0975,Vía Las Palmas,Losa,MEZCLAS DEL VALLE,28,2026-09-01,28,100,210.4,8.6,17.6,J. Restrepo
+CIL-0766,Vía Las Palmas,Viga,Mezclas Del Valle,28,2026-03-14,14,150,490.3,12.4,23.5,L. Zapata
+CIL-0297,Torre Laureles,Losa,Premezclados Norte,28,2026-03-12,14,150,510.6,7.9,20.4,L. Zapata
+CIL-0355,Colegio Bello Oriente,Losa,MEZCLAS DEL VALLE,28,2026-11-09,7,100,"133,6","18,4",23.7,J. Restrepo
+CIL-0688,Hospital Itagüí,Zapata,Premezclados Norte,21,2026-10-31,7,100,120.0,7.6,18.7,A. Gomez
+CIL-0219,Colegio Bello Oriente,Zapata,Concretera Andina,21,29/09/2026,28,100,"198,3",-,-,J. Restrepo
+CIL-1178,Puente La Iguana,Muro,Premezclados Norte,21,25/05/2026,28,150,4105.0,N/A,33.0,L. Zapata
+CIL-0239,Torre Laureles,Losa,Concretera Andina,28,13/11/2026,28,10,229.5,12.1,18.4,M. Cardona
+CIL-0319,Puente La Iguana,Columna,Concretera Andina,35,21/10/2026,7,150,"445,6",5.3,21.8,M. Cardona
+CIL-0153,Vía Las Palmas,Columna,Concretera Andina,28,29/07/2026,28,150,583.4,10.2,28.7,A. Gomez
+CIL-0945,Puente La Iguana, Columna, Concretera Andina,35,2026-06-18,7,150,502.5,12.7,18.3,L. Zapata
+CIL-1013,COLEGIO BELLO ORIENTE,Columna,Mezclas Del Valle,28,2026-07-13,7,150,342.9,13.2,30.6,M. Cardona
+CIL-0603,Puente La Iguana,Columna,Premezclados Norte,28,26/09/2026,28,100,"252,8",9.1,14.0,L. Zapata
+CIL-1143,Puente La Iguana,Columna,  Premezclados Norte  ,35,2026-09-25,7,100,208.1,9.0,25.5,M. Cardona
+CIL-0082,Torre Laureles,Viga,Premezclados Norte,4000 psi,2026-11-20,28,150,569.1,10.1,24.6,L. Zapata
+CIL-0978,Puente La Iguana,Viga,Concretera Andina,28,2026-09-12,28,150,"621,2",13.6,24.2,J. Restrepo
+CIL-0846,Colegio Bello Oriente,Viga,Concretera Andina,28,03/09/2026,28,100,-,8.3,16.9,A. Gomez
+CIL-0443,Torre Laureles,muro ,PREMEZCLADOS NORTE,28,10/04/2026,28,100,246.5,11.8,23.9,M. Cardona
+CIL-0591,Hospital Itagüí, Columna,Mezclas Del Valle,28,2026-03-06,28,100,"253,5",11.4,19.4,A. Gomez
+CIL-1061,Puente La Iguana,Muro,Premezclados Norte,21,23/10/2026,28,150,430.4,13.1,25.5,A. Gomez
+CIL-0135,Torre Laureles,  Losa  ,Premezclados Norte,28,12/05/2026,28,150,508.7,10.5,25.3,J. Restrepo
+CIL-0665,Torre Laureles,Viga,Concretera Andina,28,2026-03-18,28,150,"436,2",11.7,22.3,L. Zapata
+CIL-0118,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-02-27,28,100,131.8,18.1,19.5,A. Gomez
+CIL-1200,Hospital Itagüí,Viga,Mezclas Del Valle,28,27/03/2026,7,100,169.4,9.6,24.5,M. Cardona
+CIL-0048,Hospital Itagüí,Columna,PREMEZCLADOS NORTE,35,30/03/2026,14,150,-578.8,10.5,28.9,L. Zapata
+CIL-1094,Colegio Bello Oriente,LOSA,Mezclas Del Valle,21,2026-08-15,28,150,297.7,20.4,19.3,L. Zapata
+CIL-0149,Vía Las Palmas,Zapata,Concretera Andina,3000 psi,2026-10-03,28,150,467.6,13.4,21.9,A. Gomez
+CIL-0064,Hospital Itagüí,Columna,Premezclados Norte,35,16/10/2026,28,150,sin dato,10.1,21.3,M. Cardona
+CIL-0025,Puente La Iguana,Viga,Concretera Andina,4000 psi,20/11/2026,28,100,242.4,12.5,25.0,M. Cardona
+CIL-0019,COLEGIO BELLO ORIENTE,Columna,Concretera Andina,5000 psi,09/04/2026,28,15,"775,6",14.5,19.9,L. Zapata
+CIL-1150,Vía Las Palmas,Columna,Mezclas Del Valle,28,18/11/2026,28,100,"242,5",99.0,18.9,L. Zapata
+CIL-1080,Vía Las Palmas,Zapata,Mezclas Del Valle,21,2026-04-09,28,100,207.7,7.0,19.6,L. Zapata
+CIL-0370,Torre Laureles,Losa,Concretera Andina,21,2026-09-02,7,100,93.8,7.6,21.6,L. Zapata
+CIL-0367,Torre Laureles,zapata ,concretera andina ,21,2026-03-20,7,150,"253,7",11.7,24.7,A. Gomez
+CIL-0669,Puente La Iguana,Viga,Premezclados Norte,28,2026-11-12,28,150,546.1,10.9,18.7,A. Gomez
+CIL-0696,Torre Laureles,Losa,  Premezclados Norte  ,21,2026-11-19,7,150,309.3,10.4,19.2,J. Restrepo
+CIL-0113,Puente La Iguana,Losa,Concretera Andina,4000 psi,25/09/2026,7,150,3251.0,11.7,999.0,A. Gomez
+CIL-0896,Torre Laureles,Viga,premezclados norte ,28,2026-02-12,7,150,"376,2",12.2,19.2,L. Zapata
+CIL-0277,Puente La Iguana,Viga, Premezclados Norte,28,2026-10-31,14,100,218.2,8.0,20.0,A. Gomez
+CIL-0246,Vía Las Palmas,Losa,MEZCLAS DEL VALLE,21,2026-03-04,7,150,272.3,10.9,26.2,L. Zapata
+CIL-1142,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,08/08/2026,28,150,511.5,13.5,22.7,J. Restrepo
+CIL-0144,Hospital Itagüí,Losa,Premezclados Norte,28 MPa,2026-11-04,28,100,251.0,"6,8",23.3,M. Cardona
+CIL-1153,Puente La Iguana,Losa,Premezclados Norte,28,14/07/2026,28,150,519.1,10.1,20.5,L. Zapata
+CIL-0607,Puente La Iguana,Losa,Premezclados Norte,28,2026-07-20,14,150,"503,7",9.0,24.6,L. Zapata
+CIL-0670,Colegio Bello Oriente,Losa,Concretera Andina,21,2026-02-09,7,150,161.8,17.7,27.1,L. Zapata
+CIL-0274,Colegio Bello Oriente,Columna,Concretera Andina,35,2026-04-07,7,150,395.4,15.8,20.8,A. Gomez
+CIL-0768, Hospital Itagüí,Zapata,Mezclas Del Valle,21,2026-07-11,28,100,163.2,12.7,19.7,M. Cardona
+CIL-0358,Colegio Bello Oriente,Viga,Concretera Andina,28,2026-02-25,7,150,292.2,14.3,22.5,L. Zapata
+CIL-1093,Hospital Itagüí,Columna,Mezclas Del Valle,28,2026-09-09,7,15,"331,6",13.7,25.8,J. Restrepo
+CIL-0041,Hospital Itagüí,Columna,Premezclados Norte,5000 psi,2026-02-24,7,100,189.3,"10,0",24.5,L. Zapata
+CIL-0705,Torre Laureles,Losa,Premezclados Norte,4000 psi,2026-10-30,14,150,"521,7",10.1,24.2,J. Restrepo
+CIL-0236,Vía Las Palmas,Columna,Mezclas Del Valle,35,2026-08-31,28,150,635.6,10.8,24.3,L. Zapata
+CIL-0886,Vía Las Palmas,Columna,Mezclas Del Valle,35,2026-09-22,28,150,699.0,6.2,22.1,L. Zapata
+CIL-0325,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-05-26,28,150,"465,7",12.6,999.0,J. Restrepo
+CIL-1130,Torre Laureles,Zapata,Premezclados Norte,21,30/05/2026,28,100,180.5,10.0,20.3,A. Gomez
+CIL-0394,Colegio Bello Oriente,Zapata,Concretera Andina,21,2026-06-10,7,100,-136.8,17.0,24.3,L. Zapata
+CIL-0861,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,2026-10-20,28,150,"427,3",13.6,21.1,L. Zapata
+CIL-1028,Puente La Iguana,Losa,Premezclados Norte,21,04/06/2026,14,150,-,11.8,18.6,L. Zapata
+CIL-0952,Colegio Bello Oriente,Columna,Mezclas Del Valle,28,2026-11-05,28,15,385.5,17.3,18.8,A. Gomez
+CIL-0094,Puente La Iguana,Zapata,Premezclados Norte,21,28/07/2026,14,15,404.8,6.7,24.4,A. Gomez
+CIL-0735,Hospital Itagüí,  Zapata  ,Mezclas Del Valle,21,12/02/2026,28,150,426.6,12.7,28.8,M. Cardona
+CIL-0879,Torre Laureles,Columna,Concretera Andina,35,2026-10-19,28,150,548.8,8.7,23.2,J. Restrepo
+CIL-0110,Vía Las Palmas,Muro,Mezclas Del Valle,21,22/04/2026,28,150,"462,1",8.7,21.1,L. Zapata
+CIL-0762,HOSPITAL ITAGÜÍ,Losa,Mezclas Del Valle,28 MPa,08/08/2026,14,100,"161,7",9.7,20.2,A. Gomez
+CIL-1016,Torre Laureles,Zapata,Concretera Andina,21 MPa,2026-03-21,7,100,110.9,13.5,24.0,L. Zapata
+CIL-1050,Colegio Bello Oriente, Viga,Concretera Andina,28,2026-10-27,28,150,"318,6",15.7,23.3,J. Restrepo
+CIL-0271,Vía Las Palmas,Zapata,Concretera Andina,21,2026-05-26,28,150,472.5,8.7,17.0,J. Restrepo
+CIL-0298,Colegio Bello Oriente,Viga,Mezclas Del Valle,28,25/03/2026,14,150,351.0,22.0,25.7,L. Zapata
+CIL-0739,Hospital Itagüí,Viga,Premezclados Norte,28,2026-08-04,7,150,386.5,12.9,17.0,L. Zapata
+CIL-0420,Torre Laureles,Columna,Premezclados Norte,28,2026-07-17,28,150,557.4,12.7,24.4,A. Gomez
+CIL-0938,Puente La Iguana,Muro,Concretera Andina,21,2026-08-27,7,100,131.2,9.3,12.0,M. Cardona
+CIL-1147,Hospital Itagüí,Viga,Premezclados Norte,28,2026-11-19,28,150,603.3,11.0,18.2,J. Restrepo
+CIL-0781,Vía Las Palmas,Viga,Mezclas Del Valle,4000 psi,09/11/2026,280,150,493.0,12.4,18.4,M. Cardona
+CIL-1010,Vía Las Palmas,Viga,concretera andina ,4000 psi,2026-06-09,14,150,459.8,7.8,17.0,J. Restrepo
+CIL-0600,Hospital Itagüí,Muro,Premezclados Norte,21,23/09/2026,14,100,153.6,10.7,22.1,M. Cardona
+CIL-0686,Hospital Itagüí,Zapata,Mezclas Del Valle,21,2026-07-16,14,100,"135,7",9.6,20.2,J. Restrepo
+CIL-0444,Colegio Bello Oriente,Muro,Mezclas Del Valle,4000 psi,2026-03-14,7,100,"185,2",,20.6,M. Cardona
+CIL-0502,Vía Las Palmas,Columna,Mezclas Del Valle,28,21/07/2026,28,150,488.6,14.2,23.8,A. Gomez
+CIL-0562,  Vía Las Palmas  ,Columna,Concretera Andina,28,2026-04-28,7,150,329.1,9.4,23.6,J. Restrepo
+CIL-0141,Colegio Bello Oriente,Losa,Mezclas Del Valle,28,08/05/2026,28,150,507.9,14.8,19.0,J. Restrepo
+CIL-0438,Torre Laureles,Viga,Premezclados Norte,28,12/08/2026,28,100,"251,0","9,6",19.3,J. Restrepo
+CIL-0264,Puente La Iguana,Zapata,Premezclados Norte,21,2026-04-08,28,150,"423,6","9,2",18.6,L. Zapata
+CIL-1174,Torre Laureles,Zapata,Premezclados Norte,21,2026-06-15,7,150,270.8,10.8,999.0,L. Zapata
+CIL-1122,Hospital Itagüí,Columna,Mezclas Del Valle,35 MPa,2026-11-18,7,150,393.0,"11,8",-,A. Gomez
+CIL-0395,colegio bello oriente ,Muro,Concretera Andina,28,2026-09-26,28,10,234.9,18.5,19.2,A. Gomez
+CIL-1195,Hospital Itagüí,Viga, Premezclados Norte,28,09/02/2026,28,150,528.6,9.9,23.1,M. Cardona
+CIL-0839,Hospital Itagüí,Viga,Mezclas Del Valle,28,2026-10-29,14,150,361.6,-,22.8,A. Gomez
+CIL-0316,Colegio Bello Oriente,Columna,Mezclas Del Valle,35,08/07/2026,7,150,396.4,15.2,20.3,L. Zapata
+CIL-0536,Puente La Iguana,Viga,Premezclados Norte,28,14/05/2026,28,150,-,8.3,25.3,J. Restrepo
